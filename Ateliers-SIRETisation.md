@@ -4,9 +4,10 @@ Présentation des membres de l'équipe
 
 ### Pour chaque participant: Nom, Prénom, AdministrationA quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 
-- Constanza Bello - DARES
+- Constanza Bello - Ministère du Travail - DARES
 - Raphaël Bevenot - DNUM Intérieur - Datalab
 - Milena Suarez Castillo - Insee
+- Quentin Desrousseaux - Minstère de l'Economie - Bercy Hub
 - Pierre-Etienne Devineau - Lab IA DINUM
 
  1) Avoir une recherche nominale intelligente 
