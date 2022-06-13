@@ -4,10 +4,6 @@
 
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
-### Présentation des membres de l'équipe 
-
-- Pour chaque participant: Nom, Prénom, Administration
-
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 
 - Enjeu pour nombreuses administrations (producteurs de données qui mettent à disposition des données géographiques, administrations qui valorisent des données géographiques, recherche)
