@@ -23,6 +23,10 @@
 ### Qu'est-ce qui a déjà été fait ? 
 
 * https://github.com/spyrales/gouvdown
+* Thème GGPlot
+* Thème HTML document
+* Thème Gitbook ?
+* Thème Xaringan ?
 
 ### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
