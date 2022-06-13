@@ -52,6 +52,28 @@
 - Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
 - Éventuellement, prendre un peu de temps pour faire des recherches sur Internet
 ### Partage d'expérience 
+
+#### OCR
+* Doctr
+* Tesseract -> a aussi un mode de segmentation 
+
+#### Extraction d'infos 
+* Grobid
+* PDFAtto 
+* PDF Miner 
+
+NER
+Coreference 
+Analyses sémantiques : Bee4Sense (pas open source, pas terrible selon JBD), NOOJ
+
+
+#### Annotation 
+* LabelStudio 
+* Rubrix -> active learning 
+* Doccano 
+
+
+
 - Ce qui a été testé (qui aurait fonctionné ou non, sur tel ou tel cas d'usage)
 - Ce qui peut-être testé facilement ? (si possible, le tester dans cet atelier)
 - Ce qu'on devrait tester plus tard 
