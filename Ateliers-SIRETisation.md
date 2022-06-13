@@ -58,6 +58,7 @@ Ce qui nous intéresse c'est la recherche multi-critères pour retrouver un éta
 - Solution en développement à l'INSEE (et non publiée) à base d'Elasticsearch et de réseaux siamois.
 
 - API SireneV4 à venir, mais avec ses contraintes (de temporalité, de nombre de requêtes)
+- [Paul-Antoine] voir aussi https://git.leximpact.dev/cquest/siretor basé sur PostGres
 
 Les difficultés :
 - recherche au niveau de l'entreprise
