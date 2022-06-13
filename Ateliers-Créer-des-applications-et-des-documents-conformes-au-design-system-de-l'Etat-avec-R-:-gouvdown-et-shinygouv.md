@@ -1,5 +1,4 @@
 
-
 ## Atelier 1 : "Définition des besoins et cadrage des objectifs finaux" (1 heure)
 
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
@@ -22,6 +21,9 @@
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
 ### Qu'est-ce qui a déjà été fait ? 
+
+* https://github.com/spyrales/gouvdown
+
 ### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
 - Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
