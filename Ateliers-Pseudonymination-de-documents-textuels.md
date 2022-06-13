@@ -8,6 +8,8 @@ Quelques liens
 - https://github.com/glample/tagger
 - Approche Lefebvre Sarrut : https://github.com/ELS-RD/anonymisation
 - https://towardsdatascience.com/why-we-switched-from-spacy-to-flair-to-anonymize-french-legal-cases-e7588566825f
+- https://guides.etalab.gouv.fr/pseudonymisation/#a-quoi-sert-ce-guide
+
 
 ### Présentation des membres de l'équipe 
 - Pour chaque participant: Nom, Prénom, Administration
