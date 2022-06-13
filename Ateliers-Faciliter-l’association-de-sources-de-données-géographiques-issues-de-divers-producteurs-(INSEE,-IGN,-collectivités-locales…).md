@@ -132,6 +132,7 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - Forum 
 - Nicolas Berthelot (IGN)
 - juliette et mael
+- Thomas Gratier (Etalab)
 
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
