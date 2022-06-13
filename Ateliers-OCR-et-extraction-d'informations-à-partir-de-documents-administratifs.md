@@ -56,16 +56,24 @@
 #### OCR
 * Doctr
 * Tesseract -> a aussi un mode de segmentation 
+* OpenCV: extraction de tableaux, lignes, colonnes 
+* Tabula: Extraction de tableaux :  (ne marche bien que pour les cas simples)
+* OCRmyPDF
+* PDFtoImage
 
 #### Extraction d'infos 
 * Grobid
 * PDFAtto 
 * PDF Miner 
+* LayoutLMv2
+* Tika 
 
-NER
-Coreference 
+NER: CamemBERT, FLAUBERT
+Coreference : AllenNLP
 Analyses sémantiques : Bee4Sense (pas open source, pas terrible selon JBD), NOOJ
 
+Méthodo testées (pas de librairies associées) : 
+* Recherche d'information dans un texte ç partur 
 
 #### Annotation 
 * LabelStudio 
