@@ -19,6 +19,9 @@
 
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 - Dans votre administration 
+
+- Apparier des postes / candidats 
+
 - Avez-vous connaissance d'autres administrations ayant ce type de besoin ? 
 ### Les changements apportés par la solution qui vont résoudre le problème
 ### Cadrage des objectifs finaux : 
