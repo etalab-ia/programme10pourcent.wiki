@@ -39,9 +39,11 @@ un peu le rôle de doc vivante.
 geolocalisation dans un zonage administratif
 
 - Quels objectifs on se donne à fin novembre ? 
+    1. Recensement des sources et des solutions opensource : Peut aller assez vite
+    2. Code pour valoriser ce catalogue: temps de développement qui dépend en opensource
+    3. Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
+    4. Sites avec interface de filtre: plus compliqué mais une première version pourrait être tentée
 
-
-- Voyez-vous des compléments ou des modifications à apporter aux obctifs énoncés sur la page projet du site 10% ? 
 
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
 
