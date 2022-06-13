@@ -67,24 +67,28 @@
 * PDF Miner 
 * LayoutLMv2
 * Tika 
-
-NER: CamemBERT, FLAUBERT
+* Camelot : PDF numérisé (ne marche pas pour des PDF images). Nécessite d'installer Poppler (plutôt que GoScript) 
+NER: CamemBERT, FLAUBERT, Spacy (le modèle pré-entrainé ne marche pas bien sur des documents spécifiques)
 Coreference : AllenNLP
 Analyses sémantiques : Bee4Sense (pas open source, pas terrible selon JBD), NOOJ
 
-Méthodo testées (pas de librairies associées) : 
-* Recherche d'information dans un texte ç partur 
+ElasticSearch (suite ELK plus python) pour du stockage de documents (son identifiant, son texte extrait, ses métadonnées)
+
+Méthodo testées : 
+* Recherche d'information dans un texte à partir d'un dictionnaire : Spacy - PhraseMatcher
+* Extraction par pattern (RegExp)
 
 #### Annotation 
 * LabelStudio 
 * Rubrix -> active learning 
 * Doccano 
 
+### A tester 
 
+DocSegTR
+CrossDomain Document Object Detection : https://arxiv.org/abs/2003.13197 
+Footnote mark detection : pas de lib Python à notre connaissance 
 
-- Ce qui a été testé (qui aurait fonctionné ou non, sur tel ou tel cas d'usage)
-- Ce qui peut-être testé facilement ? (si possible, le tester dans cet atelier)
-- Ce qu'on devrait tester plus tard 
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
 
