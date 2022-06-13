@@ -117,6 +117,11 @@ Pas un zonage d'étude, plus compliqué à court terme
 Cadastre fourni par la DGFIP à Etalab en .dxf et reconstitué en geojson
 Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 
+### Autres
+
+- https://corruss.gitlab.io/pitoolbox/reference/plot_map.html
+
+
 ## Outils
 
 - COGugaison
