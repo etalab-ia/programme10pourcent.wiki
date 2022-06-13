@@ -47,7 +47,25 @@ Présentation des membres de l'équipe
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
-### Qu'est-ce qui a déjà été fait ? 
+### Qu'est-ce qui a déjà été fait ?
+
+Ce qui nous intéresse c'est la recherche multi-critères pour retrouver un établissement (plus qu'une entreprise)
+
+- API SireneV3
+- Fabrique des Ministères sociaux
+- Annuaire des Entreprises (et pas des Etablissements) à la DINUM, à partir d'Elasticsearch sur la base SIRENE de l'INSEE, et certaines données INPI, ainsi que des sources ouvertes
+
+- Solution en développement à l'INSEE (et non publiée) à base d'Elasticsearch et de réseaux siamois.
+
+- API SireneV4 à venir, mais avec ses contraintes (de temporalité, de nombre de requêtes)
+
+Les difficultés :
+- recherche au niveau de l'entreprise
+- fiabiliser les sources ouvertes (base FINES pour les hôpitaux, base des conventions collectives)
+- question de l'historique des changements de nom d'établissementn, etc.
+
+Comprendre comment travailler ensemble
+
 ### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
 - Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
