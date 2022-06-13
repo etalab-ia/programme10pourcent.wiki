@@ -66,6 +66,8 @@ discrétionnaire.
     + Disponible par l'API données locales
     + SPARQL 
 
+* Voir aussi : https://github.com/anthill/open-moulinette
+
 ### Base des codes postaux
 
 La poste, dispo sur
