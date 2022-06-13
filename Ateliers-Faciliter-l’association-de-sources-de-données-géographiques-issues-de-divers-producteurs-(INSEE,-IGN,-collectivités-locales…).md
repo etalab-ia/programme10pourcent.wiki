@@ -5,10 +5,14 @@
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
 ### Présentation des membres de l'équipe 
+
 - Pour chaque participant: Nom, Prénom, Administration
+
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
-- Dans votre administration 
-- Avez-vous connaissance d'autres administrations ayant ce type de besoin ? 
+
+- Enjeu pour nombreuses administrations (producteurs de données qui mettent à disposition des données géographiques, administrations qui valorisent des données géographiques, recherche)
+- Oui, différents SSM, IGN
+
 ### Les changements apportés par la solution qui vont résoudre le problème
 ### Cadrage des objectifs finaux : 
 - Périmètre 
