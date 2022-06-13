@@ -97,6 +97,7 @@ Code en JavaScript.
 - COGiter
 - Pynsee : requête le COG, ; mais plutôt isoler la partie Géo dans un package dédié
 - R-drees : fonctions pour placer les DROM, etc.
+- Créacartes
 
 ### Personnes
 
@@ -105,6 +106,7 @@ Code en JavaScript.
 - François S.
 - Lionel C.
 - Sébastien N.
+- Julien J.
 - ANCT
 - Forum GeoRezo
 
@@ -119,6 +121,14 @@ Code en JavaScript.
 - Ce qu'on devrait tester plus tard 
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
+
+- recensement de l'existant afin de minimiser la production de nouveau code
+    - récolter le besoin utilisateur
+    - contacter des experts pour bien lister de manière exhaustive
+    - comparer les solutions existantes, avantages et défauts respectifs
+- construire un package qui applique les meilleures solutions / astuces
+- utiliser des standards (projection, encodage)
+- objectifs : API rapide, facile d'utilisation et bien documentée
 
 
 ## Atelier 3 : "Travail sur les livrables attendus à la fin du programme et la méthodologie à utiliser" (2 heures)
