@@ -63,6 +63,7 @@ Les difficultés :
 - recherche au niveau de l'entreprise
 - fiabiliser les sources ouvertes (base FINES pour les hôpitaux, base des conventions collectives)
 - question de l'historique des changements de nom d'établissementn, etc.
+- sujet des entreprises non diffusibles
 
 Comprendre comment travailler ensemble
 
