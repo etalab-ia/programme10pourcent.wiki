@@ -66,8 +66,6 @@ discrétionnaire.
     + Disponible par l'API données locales
     + SPARQL 
 
-* Voir aussi : https://github.com/anthill/open-moulinette
-
 ### Base des codes postaux
 
 La poste, dispo sur
@@ -133,6 +131,8 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - ANCT
 - Forum 
 - Nicolas Berthelot (IGN)
+- juliette et mael
+
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
 
