@@ -131,16 +131,6 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - ANCT
 - Forum GeoRezo
 
-## Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
-
-- Quel est l'apport de cette ressource au projet ? 
-- Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
-- Eventuellement, prendre un peu de temps pour faire des recherches sur Internet
-### Partage d'expérience 
-- Ce qui a été testé (qui aurait fonctionné ou non, sur tel ou tel cas d'usage)
-- Ce qui peut-être testé facilement ? (si possible, le tester dans cet atelier)
-- Ce qu'on devrait tester plus tard 
-
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
 
 - recensement de l'existant afin de minimiser la production de nouveau code
