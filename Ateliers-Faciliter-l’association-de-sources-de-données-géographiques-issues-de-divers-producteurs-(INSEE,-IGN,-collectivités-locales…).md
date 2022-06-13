@@ -104,10 +104,13 @@ Code en JavaScript.
 
 ### Shapefile des données carroyées
 
-5. Shapefile des données carroyées: pas un zonage d'étude
+Pas un zonage d'étude, plus compliqué à court terme
 
-5. Cadastre fourni par la DGFIP en .dxf et reconstitué en geojson
 
+### Cadastre
+
+Cadastre fourni par la DGFIP à Etalab en .dxf et reconstitué en geojson
+Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 
 ### Outils
 
