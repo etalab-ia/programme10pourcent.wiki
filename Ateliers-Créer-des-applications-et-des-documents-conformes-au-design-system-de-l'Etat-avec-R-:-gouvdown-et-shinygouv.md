@@ -27,6 +27,8 @@
 * Thème HTML document
 * Thème Gitbook ?
 * Thème Xaringan ?
+* Problème des bloc marques des ministères. Est-ce qu'il existe une API source unique pour les bloc marques des ministères ?
+
 
 ### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
