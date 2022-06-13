@@ -48,7 +48,7 @@ graduels
 - A ce stade de projet, pas d'indicateur évident. On va la jouer 
 discrétionnaire.
 
-## Atelier 2: "Etat des lieux de l'existant" (1 heure)
+# Atelier 2: "Etat des lieux de l'existant" (1 heure)
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
@@ -112,7 +112,7 @@ Pas un zonage d'étude, plus compliqué à court terme
 Cadastre fourni par la DGFIP à Etalab en .dxf et reconstitué en geojson
 Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 
-### Outils
+## Outils
 
 - COGugaison
 - COGiter
@@ -120,7 +120,7 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - R-drees : fonctions pour placer les DROM, etc.
 - Créacartes
 
-### Personnes
+## Personnes
 
 - Charlotte
 - Kim A.
@@ -131,8 +131,8 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - ANCT
 - Forum GeoRezo
 
+## Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 
-### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
 - Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
 - Eventuellement, prendre un peu de temps pour faire des recherches sur Internet
