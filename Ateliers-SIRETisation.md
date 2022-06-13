@@ -1,21 +1,46 @@
-
-
 ## Atelier 1 : "Définition des besoins et cadrage des objectifs finaux" (1 heure)
+L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.
+Présentation des membres de l'équipe
 
-*L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
+### Pour chaque participant: Nom, Prénom, AdministrationA quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 
-### Présentation des membres de l'équipe 
-- Pour chaque participant: Nom, Prénom, Administration
-### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
-- Dans votre administration 
-- Avez-vous connaissance d'autres administrations ayant ce type de besoin ? 
-### Les changements apportés par la solution qui vont résoudre le problème
-### Cadrage des objectifs finaux : 
-- Périmètre 
-- Ce qui ne rentre pas dans le périmètre 
-- Quels objectifs on se donne à fin novembre ? 
-- Voyez-vous des compléments ou des modifications à apporter aux obctifs énoncés sur la page projet du site 10% ? 
-### Peut-on définir des indicateurs de succès ? Lesquels ? 
+- Constanza Bello - DARES
+- Raphaël Bevenot - DNUM Intérieur - Datalab
+- Milena Suarez Castillo - Insee
+- Pierre-Etienne Devineau - Lab IA DINUM
+
+ 1) Avoir une recherche nominale intelligente 
+ 2) Avoir une recherche multi-critères (noms, activité/secteur, géographie), avec des critères qui changent (seul le nom serait commun)
+ 3) Être capable de sortir n résultats par recherche
+ 4) Être capable de CORRIGER / VERIFIER qu'un SIRET indiqué est correct (parfois, les SIRET déclarés par une entreprise existent mais ne désignent pas le bon établissement)
+ 5) Avoir un champ "autre nom" facultatif qui contiendrait l'historique des noms/des franchises (attention, difficile à ajouter, car pas sources ouvertes)/des noms d'usage (l'INSEE en a, mais pas en sources ouvertes)
+
+
+
+
+### Dans votre administration
+
+- Bercy Hub : a mis en open data les informations du plan de relance, et ne disposait pas des SIREN/SIRET
+- Santé : nécessité de vérifier des SIRET renseignés par des établissements de santé, qui sont parfois erronés
+- Travail : reconnaître l'entreprise qui embauche un candidat à partir du nom de l'entreprise indiqué dans une offre
+- Intérieur : Détection de fraude sur des garages fictifs, ou sur les opérateurs funéraires 
+- Insee: appariement pour des finalités statistiques entre SIRENE et des données administratives et d'enquêtes
+
+### Avez-vous connaissance d'autres administrations ayant ce type de besoin ?Les changements apportés par la solution qui vont résoudre le problèmeCadrage des objectifs finaux
+- cf ci-dessus
+
+### Périmètre
+- Renseigner le plus de champs possibles sur une entreprise (champs de recheche : libellé, données géographiques - construites à partir du code postal, du CEDEX -, secteur, NAF, SIREN/SIRET candidats, dirigeants) et le comparer de manière floue à la base SIRENE
+
+### Ce qui ne rentre pas dans le périmètre
+- noms d'usages (SAUF s'il existe des sources ouvertes utilisables)
+
+### Quels objectifs on se donne à fin novembre ?
+- Développement d'un outil (API et/ou barre de recherche) traitant le besoin décrit ci-dessous
+
+### Voyez-vous des compléments ou des modifications à apporter aux obctifs énoncés sur la page projet du site 10% ?Peut-on définir des indicateurs de succès ? Lesquels ?
+- Mise en ligne d'un service réellement innovant
+- Indicateurs de performance comparée de recherche sur différents outils en utilisant une base de données test constituée pour l'occasion (aussi peu biaisée que possible) 
 
 ## Atelier 2: "Etat des lieux de l'existant" (1 heure)
 
