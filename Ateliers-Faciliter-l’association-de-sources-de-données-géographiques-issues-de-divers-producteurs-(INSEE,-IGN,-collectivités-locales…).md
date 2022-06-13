@@ -66,12 +66,15 @@ discrétionnaire.
     + Disponible par l'API données locales
     + SPARQL 
 
+### Base des codes postaux
 
-2. Base des codes postaux: la poste, dispo sur
-data.gouv. Peut être la galère car recoupe
+La poste, dispo sur
+`data.gouv`. Peut être la galère car recoupe
 pas directement les contours de communes
 
-3. Shapefiles de l'IGN. AdminExpress (nouveau nom
+### Shapefiles de l'IGN.
+
+AdminExpress (nouveau nom
 geofla), API de l'IGN sur geoservices: département,
 région, EPCI, commune, canton.
 Il y a les DROM mais pas les TOM.
@@ -81,10 +84,14 @@ mais pas un fournisseur officiel.
 Données fournies par un `.shp`en 2154. Enjeu du 
 format: geoJSON de plus en plus adapté
 
-4. API découpages administratifs. COG, contours
+### API découpages administratifs.
+
+COG, contours
 communes, codes postaux, population, surface.
 Requêtable via API. Pas de stockage pour le moment.
 Code en JavaScript. 
+
+### Shapefile des données carroyées
 
 5. Shapefile des données carroyées: pas un zonage d'étude
 
