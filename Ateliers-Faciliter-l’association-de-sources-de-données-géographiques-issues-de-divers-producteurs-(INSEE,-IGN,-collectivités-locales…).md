@@ -93,12 +93,20 @@ Code en JavaScript.
 
 ### Outils
 
-COGugaison, COGiter
+- COGugaison
+- COGiter
+- Pynsee : requête le COG, ; mais plutôt isoler la partie Géo dans un package dédié
+- R-drees : fonctions pour placer les DROM, etc.
 
 ### Personnes
 
-Charlotte sur les codes postaux
-
+- Charlotte
+- Kim A.
+- François S.
+- Lionel C.
+- Sébastien N.
+- ANCT
+- Forum GeoRezo
 
 
 ### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
