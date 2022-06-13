@@ -77,12 +77,23 @@ pas directement les contours de communes
 AdminExpress (nouveau nom
 geofla), API de l'IGN sur geoservices: département,
 région, EPCI, commune, canton.
-Il y a les DROM mais pas les TOM.
-Shapefile de l'IRIS fourni par l'Insee. 
-Shapefiles des circonscriptions: dispo sur data.gouv
-mais pas un fournisseur officiel.
+
 Données fournies par un `.shp`en 2154. Enjeu du 
 format: geoJSON de plus en plus adapté
+
+Il y a les DROM mais pas les TOM.
+Pour les TOM,
+où trouve-t-on les shapefiles officiels ?
+
+### Shapefile des IRIS
+
+Fourni par l'Insee. 
+
+### Shapefiles des circonscriptions
+
+Dispo sur data.gouv
+mais pas un fournisseur officiel ?
+
 
 ### API découpages administratifs.
 
