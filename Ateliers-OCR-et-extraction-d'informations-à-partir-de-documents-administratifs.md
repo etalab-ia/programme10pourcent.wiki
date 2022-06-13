@@ -85,7 +85,7 @@ Méthodo testées :
 
 ### A tester 
 
-DocSegTR
+DocSegTR : https://arxiv.org/pdf/2201.11438.pdf
 CrossDomain Document Object Detection : https://arxiv.org/abs/2003.13197 
 Footnote mark detection : pas de lib Python à notre connaissance 
 
