@@ -129,7 +129,8 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - Sébastien N.
 - Julien J.
 - ANCT
-- Forum GeoRezo
+- Forum 
+- Nicolas Berthelot (IGN)
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
 
