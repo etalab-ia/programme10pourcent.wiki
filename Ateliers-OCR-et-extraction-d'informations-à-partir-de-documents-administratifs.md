@@ -6,6 +6,10 @@
 
 ### Présentation des membres de l'équipe 
 - Pour chaque participant: Nom, Prénom, Administration
+
+- Herman: DTNUM, DS
+
+
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 - Dans votre administration 
 - Avez-vous connaissance d'autres administrations ayant ce type de besoin ? 
@@ -14,8 +18,19 @@
 - Périmètre 
 - Ce qui ne rentre pas dans le périmètre 
 - Quels objectifs on se donne à fin novembre ? 
+
+- Brique OCR (inclu le prétraiement en lien avec la qualité de l'image)
+- Brique de compréhension de documents (comprendre la structure du doc (titres, chapitres, etc. )
+- Extraction d'informations 
+- Enrichissement de documents avec des métadonnées 
+- Brique de corrections d'erreur 
+
 - Voyez-vous des compléments ou des modifications à apporter aux objectifs énoncés sur la page projet du site 10% ? 
+
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
+
+- Est-ce qu'on a extrait tout ce qu'on voulait ? 
+- Est- ce que l'info extraite est correcte ? 
 
 ## Atelier 2: "Etat des lieux de l'existant" (1 heure)
 
