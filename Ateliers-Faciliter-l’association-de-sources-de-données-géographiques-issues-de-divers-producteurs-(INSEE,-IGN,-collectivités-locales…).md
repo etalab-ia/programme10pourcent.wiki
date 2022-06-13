@@ -54,7 +54,12 @@ discrétionnaire.
 
 ## 2.1. Qu'est-ce qui a déjà été fait ? 
 
-### Recensement des sources et des API:
+## Recensement des sources et des API:
+
+- https://cartonumerique.blogspot.com/p/les-donnees.html
+- https://www.data.gouv.fr/fr/pages/donnees-geographiques/
+
+### COG
 
 1. COG: purement noms de commune, identifiants
 
