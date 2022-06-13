@@ -14,6 +14,14 @@ Quelques liens
 ### Présentation des membres de l'équipe 
 - Pour chaque participant: Nom, Prénom, Administration
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
+* Cas d'usages connus
+** Pseudonymisation des décisions de justice à la Cour de cassation
+** Pseudonymisation des décisions de justice administrative au Conseil d'Etat
+** Besoin de l'agence française anticorruption pour pseudonymiser des décisions pénales
+** Ministère du travail : pseudonymisation des accords d'entreprises
+** Gendarmerie : pseudonymisation des pré plaintes en ligne
+** Documents médicaux ?
+** Décisions de la CADA (https://cada.data.gouv.fr/)
 - Dans votre administration 
 - Avez-vous connaissance d'autres administrations ayant ce type de besoin ? 
 ### Les changements apportés par la solution qui vont résoudre le problème
