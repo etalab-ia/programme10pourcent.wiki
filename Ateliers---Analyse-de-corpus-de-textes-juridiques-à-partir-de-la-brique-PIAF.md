@@ -56,14 +56,34 @@ Au préalable, quelques ressources sur PIAF et OpenTerms
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
 ### Qu'est-ce qui a déjà été fait ? 
+- [Moteur d'aggrégation des CGU]( https://github.com/OpenTermsArchive) 
+
+
+
 ### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
-- Quel est l'apport de cette ressource au projet ? 
+
+- [haystack](https://github.com/deepset-ai/haystack)
+ - Quel est l'apport de cette ressource au projet ? 
+
+Permetd'orchestrer les différentes phases du pipeline : document retrieval, question answering, et éventuellement summarization. 
+
 - Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
+Sembe utilisable tel quel
+
 - Eventuellement, prendre un peu de temps pour faire des recherches sur Internet
 ### Partage d'expérience 
+
+
 - Ce qui a été testé (qui aurait fonctionné ou non, sur tel ou tel cas d'usage)
+
+ - PIAF sur pré plaintes en ligne, premiers résultats encourageants.
+
 - Ce qui peut-être testé facilement ? (si possible, le tester dans cet atelier)
+Comportement de PIaf avec des tableaux (Sur un exemple, il galère)
+
 - Ce qu'on devrait tester plus tard 
+
+
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
 
