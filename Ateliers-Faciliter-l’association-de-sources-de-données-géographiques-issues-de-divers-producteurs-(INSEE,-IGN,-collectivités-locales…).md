@@ -1,15 +1,13 @@
-
-
-## Atelier 1 : "Définition des besoins et cadrage des objectifs finaux" (1 heure)
+# Atelier 1 : "Définition des besoins et cadrage des objectifs finaux" (1 heure)
 
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
-### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
+## 1.1 A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 
 - Enjeu pour nombreuses administrations (producteurs de données qui mettent à disposition des données géographiques, administrations qui valorisent des données géographiques, recherche)
 - Oui, différents SSM, IGN
 
-### Les changements apportés par la solution qui vont résoudre le problème
+## 1.2 Les changements apportés par la solution qui vont résoudre le problème
 
 Aujourd'hui, la valorisation de données géographiques peut-être pénible car il faut récupérer des
 sources diverses et pas toujours évidentes à apparier. 
@@ -19,7 +17,7 @@ pour mettre en ochérence les fichiers géographiques en amont (shapefiles et CO
 - IGN : plateforme pour harmoniser les données de l'Etat (geoplateforme)
 - côté millésimes COG : package `COGugaison` fait bien le taf
 
-### Cadrage des objectifs finaux : 
+## 1.3. Cadrage des objectifs finaux : 
 
 - 4 objectifs jouables à court terme:
     * Catalogue des sources IGN et Insee et de la manière dont on peut
@@ -33,16 +31,17 @@ un peu le rôle de doc vivante.
 - Ce qui ne rentre pas dans le périmètre : 
 geolocalisation dans un zonage administratif
 
-- Quels objectifs on se donne à fin novembre ? 
-    1. Recensement des sources et des solutions opensource : Peut aller assez vite
-    2. Code pour valoriser ce catalogue: temps de développement qui dépend en opensource
-    3. Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
-    4. Sites avec interface de filtre: plus compliqué mais une première version pourrait être tentée
+## 1.4.  Quels objectifs on se donne à fin novembre ? 
+
+1. Recensement des sources et des solutions opensource : Peut aller assez vite
+2. Code pour valoriser ce catalogue: temps de développement qui dépend en opensource
+3. Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
+4. Sites avec interface de filtre: plus compliqué mais une première version pourrait être tentée
 
 Fonctionnement par petits jalons avec des objectifs 
 graduels
 
-### Peut-on définir des indicateurs de succès ? Lesquels ? 
+## 1.5. Peut-on définir des indicateurs de succès ? Lesquels ? 
 
 - Nombre de réutilisations ou téléchargement est prématuré. 
 
