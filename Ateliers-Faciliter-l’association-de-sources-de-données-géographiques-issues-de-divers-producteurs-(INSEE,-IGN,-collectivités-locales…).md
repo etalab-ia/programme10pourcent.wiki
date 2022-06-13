@@ -52,7 +52,55 @@ discrétionnaire.
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
-### Qu'est-ce qui a déjà été fait ? 
+## 2.1. Qu'est-ce qui a déjà été fait ? 
+
+### Recensement des sources et des API:
+
+1. COG: purement noms de commune, identifiants
+
+* COG : insee.fr et référencé sur data.gouv
+    + Identifié comme un des neufs jeux de données stratégiques de l'open-data par le service public de la donnée).
+    + Les autres zonages qui sont non gérés officiellement par l'Insee : IRIS, EPCI, circonscriptions électorales, etc. 
+    + Historique des fusions/disparitions de communes ajoute une complexité
+* COG: 
+    + Disponible par l'API données locales
+    + SPARQL 
+
+
+2. Base des codes postaux: la poste, dispo sur
+data.gouv. Peut être la galère car recoupe
+pas directement les contours de communes
+
+3. Shapefiles de l'IGN. AdminExpress (nouveau nom
+geofla), API de l'IGN sur geoservices: département,
+région, EPCI, commune, canton.
+Il y a les DROM mais pas les TOM.
+Shapefile de l'IRIS fourni par l'Insee. 
+Shapefiles des circonscriptions: dispo sur data.gouv
+mais pas un fournisseur officiel.
+Données fournies par un `.shp`en 2154. Enjeu du 
+format: geoJSON de plus en plus adapté
+
+4. API découpages administratifs. COG, contours
+communes, codes postaux, population, surface.
+Requêtable via API. Pas de stockage pour le moment.
+Code en JavaScript. 
+
+5. Shapefile des données carroyées: pas un zonage d'étude
+
+5. Cadastre fourni par la DGFIP en .dxf et reconstitué en geojson
+
+
+### Outils
+
+COGugaison, COGiter
+
+### Personnes
+
+Charlotte sur les codes postaux
+
+
+
 ### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
 - Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
