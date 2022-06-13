@@ -21,15 +21,14 @@ pour mettre en ochérence les fichiers géographiques en amont (shapefiles et CO
 
 ### Cadrage des objectifs finaux : 
 
-3 objectifs jouables à court terme:
-
-- Catalogue des sources IGN et Insee et de la manière dont on peut
+- 4 objectifs jouables à court terme:
+    * Catalogue des sources IGN et Insee et de la manière dont on peut
 les associer : faire connaître existant (geodata.gouv.fr)
-- production de code et d'un site web pour valoriser ça (sélecteurs pour jouer 
+    * production de code et d'un site web pour valoriser ça (sélecteurs pour jouer 
 la granularité,
 l'année, restriction zone géographique). Le site web joue
 un peu le rôle de doc vivante. 
-- Recenser et normaliser les solutions qui existent
+    * Recenser et normaliser les solutions qui existent
 
 - Ce qui ne rentre pas dans le périmètre : 
 geolocalisation dans un zonage administratif
@@ -40,8 +39,15 @@ geolocalisation dans un zonage administratif
     3. Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
     4. Sites avec interface de filtre: plus compliqué mais une première version pourrait être tentée
 
+Fonctionnement par petits jalons avec des objectifs 
+graduels
 
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
+
+- Nombre de réutilisations ou téléchargement est prématuré. 
+
+- A ce stade de projet, pas d'indicateur évident. On va la jouer 
+discrétionnaire.
 
 ## Atelier 2: "Etat des lieux de l'existant" (1 heure)
 
