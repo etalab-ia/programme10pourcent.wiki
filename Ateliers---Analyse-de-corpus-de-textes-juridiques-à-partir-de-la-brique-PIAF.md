@@ -15,16 +15,41 @@ Au préalable, quelques ressources sur PIAF et OpenTerms
 
 ### Présentation des membres de l'équipe 
 - Pour chaque participant: Nom, Prénom, Administration
+- Daphné Pertsekos - Gendarmerie
+- Gladys Baudet - DREES, MSS
+
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
-- Dans votre administration 
-- Avez-vous connaissance d'autres administrations ayant ce type de besoin ? 
+- Répondre à la demande du lanceur de projet : moteur de recherche et interrogation des différentes CGU
+- Valider les plaintes en lignes en s'assurant que tous les éléments nécessaires ont été fournis
+- Questions/réponses droits des patients
+- Mémos et notes pour que les gendarmes puissent interroger la base documentaire qui régit leurs fonctions
+
 ### Les changements apportés par la solution qui vont résoudre le problème
+- 
+
 ### Cadrage des objectifs finaux : 
-- Périmètre 
+- Périmètre : CGU (et pré-plaintes si accès aux données possible) : 
+    - bloc requêtage pour récupérer les paragraphes d'intérêt
+    - bloc PIAF pour chercher la réponse dans chaque bloc
+
 - Ce qui ne rentre pas dans le périmètre 
+    - correction orthographique des questions/réponses
+    - 
+
 - Quels objectifs on se donne à fin novembre ? 
-- Voyez-vous des compléments ou des modifications à apporter aux obctifs énoncés sur la page projet du site 10% ? 
+    - 
+
+- Voyez-vous des compléments ou des modifications à apporter aux objectifs énoncés sur la page projet du site 10% ? 
+    - récupérer plusieurs éléments non contigus dans un même paragraphe
+    - détecter qu'il n'y a pas de réponse / réponse "je ne sais pas"
+    - numération / comparaison
+    - comparer les réponses des différentes CGU
+
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
+- avoir un moteur de recherche par mots-clés dans les différentes CGU
+- avoir déployé piaf sur ces CGU
+
+- comparer le gain de temps entre l'existant et la solution implémentée
 
 ## Atelier 2: "Etat des lieux de l'existant" (1 heure)
 
