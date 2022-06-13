@@ -4,6 +4,11 @@
 
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
+Quelques liens 
+- https://github.com/glample/tagger
+- Approche Lefebvre Sarrut : https://github.com/ELS-RD/anonymisation
+- https://towardsdatascience.com/why-we-switched-from-spacy-to-flair-to-anonymize-french-legal-cases-e7588566825f
+
 ### Présentation des membres de l'équipe 
 - Pour chaque participant: Nom, Prénom, Administration
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
