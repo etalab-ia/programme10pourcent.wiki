@@ -129,6 +129,8 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - Pynsee : requête le COG, ; mais plutôt isoler la partie Géo dans un package dédié
 - R-drees : fonctions pour placer les DROM, etc.
 - Créacartes
+- datawrapper
+- flourish
 
 ## Personnes
 
