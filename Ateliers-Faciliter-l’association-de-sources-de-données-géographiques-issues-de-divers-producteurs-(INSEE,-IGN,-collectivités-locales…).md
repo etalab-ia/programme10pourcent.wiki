@@ -14,11 +14,35 @@
 - Oui, différents SSM, IGN
 
 ### Les changements apportés par la solution qui vont résoudre le problème
+
+Aujourd'hui, la valorisation de données géographiques peut-être pénible car il faut récupérer des
+sources diverses et pas toujours évidentes à apparier. 
+De nombreuses administrations ou labos de recherche ont développé des solutions 
+pour mettre en ochérence les fichiers géographiques en amont (shapefiles et COG)
+
+- IGN : plateforme pour harmoniser les données de l'Etat (geoplateforme)
+- côté millésimes COG : package `COGugaison` fait bien le taf
+
 ### Cadrage des objectifs finaux : 
-- Périmètre 
-- Ce qui ne rentre pas dans le périmètre 
+
+3 objectifs jouables à court terme:
+
+- Catalogue des sources IGN et Insee et de la manière dont on peut
+les associer : faire connaître existant (geodata.gouv.fr)
+- production de code et d'un site web pour valoriser ça (sélecteurs pour jouer 
+la granularité,
+l'année, restriction zone géographique). Le site web joue
+un peu le rôle de doc vivante. 
+- Recenser et normaliser les solutions qui existent
+
+- Ce qui ne rentre pas dans le périmètre : 
+geolocalisation dans un zonage administratif
+
 - Quels objectifs on se donne à fin novembre ? 
+
+
 - Voyez-vous des compléments ou des modifications à apporter aux obctifs énoncés sur la page projet du site 10% ? 
+
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
 
 ## Atelier 2: "Etat des lieux de l'existant" (1 heure)
