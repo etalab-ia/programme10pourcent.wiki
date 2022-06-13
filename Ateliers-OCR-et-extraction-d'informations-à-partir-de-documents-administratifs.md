@@ -7,7 +7,14 @@
 ### Présentation des membres de l'équipe 
 - Pour chaque participant: Nom, Prénom, Administration
 
-- Herman: DTNUM, DS
+- Herman Woehrel: DTNUM, data scientist
+- Pavel Soriano: HAS, data scientist
+- Jean-Baptiste Delfau: DGGN, data scientist
+- Fabrice Jourdan: DNUM du Ministère de l'Intérieur, data scientist
+- Guillaume Vimont : Labo BI du Ministère des Armées, data scientist
+- Théo Zangato : Labo BI du Ministère des Armées, data scientist
+- Julie Mordacq : Labo BI du Ministère des Armées, data scientist
+- Alix Mansueto : Labo BI du Ministère des Armées, data scientist
 
 
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
