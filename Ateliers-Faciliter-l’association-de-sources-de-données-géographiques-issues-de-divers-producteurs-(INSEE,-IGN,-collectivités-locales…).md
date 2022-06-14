@@ -265,15 +265,29 @@ _Le but de cet atelier est de réfléchir aux canaux de travail collaboratif que
 ### Communication interne :
 #### Quel canaux de communication allez-vous utiliser préférentiellement ? Tchap, mails, etc. ?
 
+Tchap pour le début, puis si l'ampleur du projet le requiert, basculement sur Slack
+
 ### Planification
 #### Comment gérer les tâches et les TO-DO ? Issues et discussions Github, Jira, Notion, etc. ?
 
+Issues sur GitHub par habitude professionnelle. Gestion des TO-DO sur GitHub également. 
+
 ### Le code
 #### Où héberger le code ?
+
+GitHub, ne pas oublier de le mettre sous licence Open Source.
+
 #### Comment gérer les branches git dans votre projet ?
+
+Fonctionnement par branche uniquement par pull request.
+Puis discussions, et seulement suite à validation interne produire une merge en master.
 
 ### Les données
 #### Comment partager des fichiers et des données ?
+
+Stockage du datalab S3.
+Interfacer avec cargo ? 
+
 #### Où héberger les éventuelles bases de données ?
 
 ### Retour sur l'infrastructure
