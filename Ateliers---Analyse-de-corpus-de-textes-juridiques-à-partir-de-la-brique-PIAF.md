@@ -122,7 +122,7 @@ _/!\ Pas de données annotées, donc pas de moyen de mesurer la qualité du rés
     - OU notre propre Streamlit pour ajouter un bouton "Etes-vous satisfait de la réponse ?" pour évaluer l'outil
 - Preprocess l'ensemble des CGU et store dans une BDD
 
-#### Questions en suspend, à poser au porteur de projet
+#### Questions en suspens, à poser au porteur de projet
 - Annotations sur CGU ? Si porteur de projet (pour validation)
 - Appel à la communauté Open Terms Archive pour annotations ?
     - Permettrait l'ajout d'une métrique
