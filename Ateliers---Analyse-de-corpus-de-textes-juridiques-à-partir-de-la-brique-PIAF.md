@@ -51,26 +51,31 @@ Au préalable, quelques ressources sur PIAF et OpenTerms
 
 - comparer le gain de temps entre l'existant et la solution implémentée
 
-## Atelier 2: "Etat des lieux de l'existant" (1 heure)
+## Atelier 2: "État des lieux de l'existant" (1 heure)
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
 ### Qu'est-ce qui a déjà été fait ? 
-- [Moteur d'aggrégation des CGU]( https://github.com/OpenTermsArchive) 
+- [Moteur d’agrégation des CGU]( https://github.com/OpenTermsArchive) 
 
 
 
-### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
+### Avez-vous connaissance de répertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 
 - [haystack](https://github.com/deepset-ai/haystack)
- - Quel est l'apport de cette ressource au projet ? 
 
-Permetd'orchestrer les différentes phases du pipeline : document retrieval, question answering, et éventuellement summarization. 
+  - Permet d'orchestrer les différentes phases du pipeline : document retrieval, question answering, et éventuellement summarization. 
 
-- Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
-Sembe utilisable tel quel
+  - Ressource utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
+Semble utilisable tel quel
 
-- Eventuellement, prendre un peu de temps pour faire des recherches sur Internet
+- [Weaviate](https://github.com/semi-technologies/weaviate)
+
+  - Weaviate is a low-latency vector search engine with out-of-the-box support for different media types (text, images, etc.). It offers Semantic Search, Question-Answer-Extraction, Classification, Customizable Models (PyTorch/TensorFlow/Keras), and more. Built from scratch in Go.
+
+  - Permet d'intégrer n'importe quel modèle de hugging face, et intégrable à haystack. 
+
+
 ### Partage d'expérience 
 
 
