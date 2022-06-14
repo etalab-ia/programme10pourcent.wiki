@@ -154,19 +154,42 @@ _Le but de cet atelier est de réfléchir aux canaux de travail collaboratif que
 ### Communication interne :
 #### Quel canaux de communication allez-vous utiliser préférentiellement ? Tchap, mails, etc. ?
 
+Tchap pour la communication, github wiki pour partager des propositions/décisions structurées.
+Mail pour contacter les parties prenantes qui ne sont pas encore embarquées dans le projet.
+
 ### Planification
 #### Comment gérer les tâches et les TO-DO ? Issues et discussions Github, Jira, Notion, etc. ?
 
+Kanban dans github project partagé.
+
 ### Le code
 #### Où héberger le code ?
+
+Github, avec des comptes perso, sur etalab-ia.
+
 #### Comment gérer les branches git dans votre projet ?
+
+Un dépôt data-prep + construction Elastic + requêtes Elastic
+Un dépôt avec l'API
 
 ### Les données
 #### Comment partager des fichiers et des données ?
+
+Partage de données de test par github pour les données ouvertes de petite taille. Creuser si on peut mettre des données publiques issues de l'INSEE avec des adresses sur github.
+
 #### Où héberger les éventuelles bases de données ?
+
+Utilisation d'une base SQL tampon (PostgreSQL) ?
+Persistance Elastic dans onyxia dans la phase de développement.
+Phase de prod à décider plus tard si on veut exposer un service.
 
 ### Retour sur l'infrastructure
 #### Où héberger quoi ? 
+
+Onyxia en phase de développement.
+
 #### Avez-vous besoin de soutien infra ?
+
+Oui : possibilité de solliciter des experts Onyxia 
 
 _S'il vous reste du temps, vous pouvez commencer à mettre en place ces outils (un salon tchap a déjà été créé pour chacun des projets), et comment à vous répartir des tâches, et pourquoi pas mettre à jour votre calendrier prévisionnel en conséquence._
