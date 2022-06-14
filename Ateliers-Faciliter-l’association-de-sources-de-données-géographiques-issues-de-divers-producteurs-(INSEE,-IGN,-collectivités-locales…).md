@@ -79,6 +79,9 @@ La poste, dispo sur
 `data.gouv`. Peut être la galère car recoupe
 pas directement les contours de communes
 
+BAN: donne une adresse (x,y) : associée à la fois
+au code postal et au code commune
+
 ### Shapefiles de l'IGN.
 
 AdminExpress (nouveau nom
@@ -196,6 +199,24 @@ On commencerait par deux granularités fondamentales qui ne correspondent pas:
 
 - niveau communal: matching au COG --> permettra les zonages supracommunaux. Commune enclavée: comment c'est géré par l'IGN ? 
 - niveau code postal: sources la poste: pas sûr dispo toutes les années ? 
+
+Dans les fonctions niveau utilisateur:
+
+arguments
+
++ restrictions zones géographiques: département ça marche
++ année: ça dépendra des millésimes dispo de la poste
++ granularité: ça a du sens que pour le zonage administratif
+
+input: nos sources open-data
+
+output:
+
+- intermédiaire: shapefiles en cache sous S3 pour accélérer les téléchargements et/ou 
+changements de format
+- final: 
+
+Reste en 2154 mais à documenter
 
 3️⃣ Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
 
