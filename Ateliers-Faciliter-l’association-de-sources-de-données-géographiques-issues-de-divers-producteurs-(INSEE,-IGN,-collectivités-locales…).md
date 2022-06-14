@@ -210,47 +210,36 @@ arguments
 
 input: nos sources open-data
 
+3️⃣ Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
+
+objectif de septembre à mi octobre
+
+4️⃣ Sites avec interface de filtre: plus compliqué mais une première version pourrait être tentée
+
+objectif mi-octobre fin novembre
+
+
+### Le livrable final 
+
 output:
 
 - intermédiaire: shapefiles en cache sous S3 pour accélérer les téléchargements et/ou 
 changements de format
-- final: 
+- final: API requêtée par l'utilisateur
 
 Reste en 2154 mais à documenter
 
-3️⃣ Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
-
-4️⃣ Sites avec interface de filtre: plus compliqué mais une première version pourrait être tentée
-
-_L'objectif de cet atelier est de déterminer au sein de chaque groupe les jalons opérationnels de votre projet, ainsi que la production qui constituera le rendu majeur du projet.
-Par exemple, un jalon peut être la mise en place d'une infrastructure, le développement d'un produit intermédiaire (documentation, API, logiciel, base de données, etc.), une contribution à un produit libre déjà existant, la réalisation d'une batterie de tests, etc.
-La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr être complétée etr évoluer au fil des projets, l'objectif de cette séance est de se donner un premier guide pour structurer les collaborations._
-
-## Les parties prenantes du projet
-#### Qui contribue au projet (noms et principales compétences) ? _TO DO_
-
-#### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : _TO DO_
-
-### Le livrable final 
-#### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) : _TO DO_
-#### Les jalons intermédiaires (tests, développements, etc.): 
-- Jalon "notre premier jalon" : nature et description
-- Jalon "nos premiers tests" : 
-- Jalon "notre deuxième jalon" : nature et description
-- ...
 
 #### Les premiers "quick wins" par lesquels nous voulons commencer
-- ...
 
-### Les sources de données envisagées (en phase d'entraîment, de tests, de production, etc.)
--
--
+catalogue
+
 
 ### Les technologies envisagées
-- python3 / R / etc.
-- bibliothèques ...
-- framework web ...
-- BDD ..., index ..., ETL ..., etc.
+
+- existant en `r` mais on reprned pas tout
+- notre code en python
+- api appelée dans langage désiré
 
 ### L'infrastructure requise
 - ...
