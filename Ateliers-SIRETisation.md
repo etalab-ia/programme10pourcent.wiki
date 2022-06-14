@@ -79,7 +79,6 @@ Comprendre comment travailler ensemble
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
 
-
 ## Atelier 3 : "Travail sur les livrables attendus à la fin du programme et la méthodologie à utiliser" (2 heures)
 
 _L'objectif de cet atelier est de déterminer au sein de chaque groupe les jalons opérationnels de votre projet, ainsi que la production qui constituera le rendu majeur du projet.
@@ -87,22 +86,54 @@ Par exemple, un jalon peut être la mise en place d'une infrastructure, le déve
 La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr être complétée etr évoluer au fil des projets, l'objectif de cette séance est de se donner un premier guide pour structurer les collaborations._
 
 ### Les parties prenantes du projet
-#### Qui contribue au projet (noms et principales compétences) ? _TO DO_
-#### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : _TO DO_
+#### Qui contribue au projet (noms et principales compétences) ? 
+- Milena : bonne connaissance de la base SIRENE, et d'autres bases INSEE (ex : base du recensement), expérience d'Elasticsearch (api Python) sur la base des entreprises. A participé à la mise en place d'un réseau siamois pour enrichir conjoitement les données recensement et les données SIRENE. Maîtrise d'Onyxia, et co-organise le Funathon de l'INSEE.
+- Constanza : data scientist, connaît les cas d'usage de la DARES, et sera accompagnée par une autre personne de la DARES
+- Geoffrey : bonne connaissance de SIRENE et de plusieurs bases open data de donnée d'entreprises. Data engineer, expert de la partie ops et traitement d'ingénieur. Bonne maîtrise d'Elasticsearch. L'annuaire des entreprises a déjà une infrastructure en place (DAG Airflow pour mettre à jour la base, API en IO, proxy de filtrage des requêtes pour Elasticsearch, interface web de recherche directe - peu de possibilités de recherche avancée, et c'est volontaire), ainsi que des dépôts ouverts. Remarque : les résultats affichés sont triés par nombre d'entreprises ouvertes.
+- Raphäel : dev, data analyst, data science, data engineering. Pas encore d'expérience en Elastic. Serveur en FastAPI.
+- William : prend en main Elasticsearch (api Python), compétence data science et deep learning. Utilisateur de la base SIRENE de l'INSEE. Connaît bien les données INPI.
+- PE :  python, dont Elastic python. Compétences back python et data science. Utilisateur de SIRENE.
+
+
+#### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : 
+    - l'INPI : publication du code source de William. Accès aux équipes de l'INPI pour se documenter sur les données ouvertes proposées par l'INPI. *QUESTIONS* : peut-on accéder aux données sans passer par un FTP ? Peut-pn accéder aux données de test (après nettoyage d'éventuelles données non publiques).
+    - Etalab : code Annuaire entreprise ouvert.
+    - INSEE : le code pourra-t-il être mis à disposition de 10%, voire être publié en open source ?
+    
+    _1) Avoir une recherche nominale intelligente_
+    _2) Avoir une recherche multi-critères (noms, activité/secteur, géographie), avec des critères qui changent (seul le nom serait commun)_
+    _3) Être capable de CORRIGER / VERIFIER qu'un SIRET indiqué est correct (parfois, les SIRET déclarés par une entreprise existent mais ne désignent pas le bon établissement)_
+
+    _4) Avoir un champ "autre nom" facultatif qui contiendrait l'historique des noms/des franchises (attention, difficile à ajouter, car pas sources ouvertes)/des noms d'usage (l'INSEE en a, mais pas en sources ouvertes)_
+
+    
 
 ### Le livrable final 
-#### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) : _TO DO_
+#### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) :  
+- une bibliothèque documentée permettant de construire un index Elasticsearch (à partir d'une base de donneés INSEE, et de diverses autres sources), de le mettre à jour, et d'effectuer des recherches. On laisse chaque administration désirant utiliser cette bibliothèque déployer son propre service en traitant une base de données qu'elle héberge localement.
+
+#### Les briques :
+-*bibliothèque avec pipeline de récupération/actualisation des données, piepline de génération d'Elasticsearch, code qui interroge Elastic sur un maximum de champs facultatifs, module de test de requêtage*. Un dépôt éventuel avec une *API pour servir les données*. 
+- lib python d'Elastic (module elasticsearch) pour construction et requêtage  des index
+- un ETL de notre choix pour l'acquisition et l'indexation des nouvelles données, et pour la mise à jour de la base de données (tout dumper, puis remplacer toute la base progressivement)
+- tests avec pytest/unittest
+- doc de tous les codes Python (docstrings ?)
+- doc du schéma de données
+- données des exemples d'appel à nos fonctions Elasticsearch adaptés à divers cas d'usage
+- Eventuel dépôt *machine learning*.
+
 #### Les jalons intermédiaires (tests, développements, etc.): 
-- Jalon "notre premier jalon" : nature et description
-- Jalon "nos premiers tests" : 
-- Jalon "notre deuxième jalon" : nature et description
-- ...
+- Jalon *"prise en main des données et des sources"* : acquisition des codes sources (code ouvert Annuaire Entreprise Etalab, solliciter le code interne INSEE et le code SocialGouv de la fabriques des Ministères sociaux, qu'on va inviter à collaborer au projet). Benchmark de ces codes.
+- Jalon "Cartographie des données ouvertes intéressantes" : échanger avec l'INPI pour savoir comment récupérer de manière pratique leurs données ouvertes (aujourd'hui, les données sont déposées régulièrement sur un serveur auxquels l'annuaire entreprise accède en FTP), récupérer les diverses sources ouvertes (l'annuaire entreprises a commencé une carto), si possible les sources ouvertes régulièrement mises à jour
+- Jalon *"mise en place d'une infrastructure commune de développement"* :  Onyxia pour héberger notre Elastic
+- Jalon "notre deuxième jalon" : développement de modules documentés
+- Jalon "traiter l'historique"
 
 #### Les premiers "quick wins" par lesquels nous voulons commencer
-- ...
+- ajout d'informations géocodées dans un index, et recherche sur ce critère
 
 ### Les sources de données envisagées (en phase d'entraîment, de tests, de production, etc.)
--
+- à compléter avec le premier jalon
 -
 
 ### Les technologies envisagées
@@ -112,11 +143,10 @@ La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr êtr
 - BDD ..., index ..., ETL ..., etc.
 
 ### L'infrastructure requise
-- ...
+- Onyxia
 
 ### Des remarques sur la maintenance à long terme de la solution envisagée ?
 - ...
-
 ------------
 ## Atelier 4 : "Recensement des besoins techniques (canal tchap ? repo git ? besoin d’infra ?)" (1 heure)
 _Le but de cet atelier est de réfléchir aux canaux de travail collaboratif que vous allez employer._
