@@ -1,25 +1,31 @@
-# Atelier 1 : "Définition des besoins et cadrage des objectifs finaux" (1 heure)
+----------
+# Atelier 1 : "Définition des besoins et cadrage des objectifs finaux"
 
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
-## 1.1 A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
+## :one: A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 
-- Enjeu pour nombreuses administrations (producteurs de données qui mettent à disposition des données géographiques, administrations qui valorisent des données géographiques, recherche)
-- Oui, différents SSM, IGN
+- Enjeu pour nombreuses administrations (producteurs de données qui mettent à disposition des données géographiques, administrations qui valorisent des données géographiques)
+- Enjeu pour la recherche et les journalistes
 
-## 1.2 Les changements apportés par la solution qui vont résoudre le problème
+On peut résoudre des difficultés de valorisation de données
+géographiques pour tous ces publics
+
+## 2️⃣ Les changements apportés par la solution qui vont résoudre le problème
 
 Aujourd'hui, la valorisation de données géographiques peut-être pénible car il faut récupérer des
 sources diverses et pas toujours évidentes à apparier. 
 De nombreuses administrations ou labos de recherche ont développé des solutions 
-pour mettre en ochérence les fichiers géographiques en amont (shapefiles et COG)
+pour mettre en cohérence les fichiers géographiques en amont (shapefiles et COG)^[L'IGN devrait à termes développer une plateforme pour harmoniser les données qu'elle produit (sous le nom geoplateforme) mais ce n'est pas immédiat et ce n'est pas exactement la même chose que nous]. 
 
-- IGN : plateforme pour harmoniser les données de l'Etat (geoplateforme)
-- côté millésimes COG : package `COGugaison` fait bien le taf
+Les ressources existantes sont listées [plus bas 👇](#recensement).
 
-## 1.3. Cadrage des objectifs finaux : 
+L'objectif est de développer un outil léger pour l'utilisateur, user-friendly
+avec de la documentation claire et interactive. 
 
-- 4 objectifs jouables à court terme:
+## 3️⃣ Cadrage des objectifs finaux : 
+
+- 4 objectifs consécutifs qui apparaissent jouables à court terme
     * Catalogue des sources IGN et Insee et de la manière dont on peut
 les associer : faire connaître existant (geodata.gouv.fr)
     * production de code et d'un site web pour valoriser ça (sélecteurs pour jouer 
@@ -28,10 +34,16 @@ l'année, restriction zone géographique). Le site web joue
 un peu le rôle de doc vivante. 
     * Recenser et normaliser les solutions qui existent
 
-- Ce qui ne rentre pas dans le périmètre : 
-geolocalisation dans un zonage administratif
+Pour le calendrier 👇 
 
-## 1.4.  Quels objectifs on se donne à fin novembre ? 
+⚠️ On peut potentiellement faire rentrer beaucoup de choses dans le projet. On va
+restreindre le périmètre pour éviter d'être noyé:
+par exemple la geolocalisation dans un zonage administratif
+(_donne moi un $(x,y)$ je te donnerai les zonages auquel tu
+appartiens_) n'est pas envisagée dans une première version
+du projet
+
+## 4️⃣ Quels objectifs on se donne à fin novembre ? 
 
 1. Recensement des sources et des solutions opensource : Peut aller assez vite
 2. Code pour valoriser ce catalogue: temps de développement qui dépend en opensource
@@ -52,7 +64,7 @@ discrétionnaire.
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
-## 2.1. Qu'est-ce qui a déjà été fait ? 
+## 2.1. Qu'est-ce qui a déjà été fait ? {#recensement}
 
 ## Recensement des sources et des API:
 
