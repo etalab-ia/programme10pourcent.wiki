@@ -12,6 +12,7 @@ Au préalable, quelques ressources sur PIAF et OpenTerms
 - https://search.piaf.etalab.studio/dila
 - https://etalab-ia.github.io/knowledge-base/piaf/howtos/index.html
 - Open terms Archiv : https://opentermsarchive.org/fr
+- https://www.deepset.ai/weaviate-vector-search-engine-integration
 
 ### Présentation des membres de l'équipe 
 - Pour chaque participant: Nom, Prénom, Administration
