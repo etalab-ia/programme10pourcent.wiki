@@ -1,6 +1,8 @@
 Notes issues des ateliers du 13 et 14 juin 2020:
 
 - [Atelier 1️⃣ "Définition des besoins et cadrage des objectifs finaux"](#atelier1)
+- [Atelier 2️⃣ ](#atelier2)
+- [Atelier 3️⃣ ](#atelier3)
 
 ----------
 # Atelier 1️⃣ "Définition des besoins et cadrage des objectifs finaux" {#atelier1}
@@ -70,7 +72,7 @@ ou la méthode de travail 👇
 discrétionnaire.
 
 -----------------
-# Atelier 2️⃣ "Etat des lieux de l'existant" (1 heure)
+# Atelier 2️⃣ "Etat des lieux de l'existant" {#atelier2}
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
@@ -168,7 +170,7 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - datawrapper
 - flourish
 
-# 2️⃣ Recensement des personnes
+## 2️⃣ Recensement des personnes
 
 Les personnes de la stat publique:
 
@@ -204,7 +206,7 @@ Les autres personnes:
 - objectifs : API rapide, facile d'utilisation et bien documentée
 
 ----------------
-# Atelier 3️⃣ "Travail sur les livrables attendus à la fin du programme et la méthodologie à utiliser"
+# Atelier 3️⃣ "Travail sur les livrables attendus à la fin du programme et la méthodologie à utiliser" {#atelier3}
 
 Journée: lister les éléments à présenter aux gens (quasi un mail type)
 
