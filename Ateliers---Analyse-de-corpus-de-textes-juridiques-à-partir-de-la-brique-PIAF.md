@@ -130,6 +130,7 @@ _/!\ Pas de données annotées, donc pas de moyen de mesurer la qualité du rés
 - Cas d'usage type ? 
 - "Améliorer" PIAF => nécessiterait beaucoup d'annotations ?
 - Reproduire Usable Privacy => quelle partie ?
+- Premier jet sur OTA airlines => repérer les mentions obligatoires et créer un dataset avec des paragraphes obligatoires manquants
 
 ### Les sources de données envisagées (en phase d'entraînement, de tests, de production, etc.)
 - Open Terms Archive
