@@ -289,9 +289,14 @@ Stockage du datalab S3.
 Interfacer avec cargo ? 
 
 #### Où héberger les éventuelles bases de données ?
+Éviter de passer par des BDD pour alléger la solution de transmission de l'info. Exploitation de fichiers plats, et traitement interne.
+Utilisation de tables intermédiaires peu volumineuses pour alléger les calculs, stockage via le datalab. 
 
 ### Retour sur l'infrastructure
 #### Où héberger quoi ? 
+Code : GH
+Données intermédiaires : Stockage datalab
+
 #### Avez-vous besoin de soutien infra ?
 
-_S'il vous reste du temps, vous pouvez commencer à mettre en place ces outils (un salon tchap a déjà été créé pour chacun des projets), et comment à vous répartir des tâches, et pourquoi pas mettre à jour votre calendrier prévisionnel en conséquence._
+_S'il vous reste du temps, vous pouvez commencer à mettre en place ces outils (un salon Tchap a déjà été créé pour chacun des projets), et comment à vous répartir des tâches, et pourquoi pas mettre à jour votre calendrier prévisionnel en conséquence._
