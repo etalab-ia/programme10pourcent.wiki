@@ -114,10 +114,12 @@ La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr êtr
 _/!\ Pas de données annotées, donc pas de moyen de mesurer la qualité du résultat ..?_
 
 #### Les jalons intermédiaires (tests, développements, etc.): 
-- Preprocessing des .md, 
+- Preprocessing des .md (5/6 fichiers de base), 
 - Transformation en documents utilisables par Haystack
 - Développement de la pipeline Haystack utilisant Piaf
 - Page web de résultats using [piaf agent](https://github.com/etalab-ia/piaf_agent)
+    - OU notre propre Streamlit pour ajouter un bouton "Etes-vous satisfait de la réponse ?" pour évaluer l'outil
+- Preprocess l'ensemble des CGU et store dans une BDD
 - Annotations sur CGU ? Si porteur de projet (pour validation)
 
 #### Les premiers "quick wins" par lesquels nous voulons commencer
@@ -142,17 +144,28 @@ _Le but de cet atelier est de réfléchir aux canaux de travail collaboratif que
 
 ### Communication interne :
 #### Quel canaux de communication allez-vous utiliser préférentiellement ? Tchap, mails, etc. ?
+ - Tchap
 
 ### Planification
 #### Comment gérer les tâches et les TO-DO ? Issues et discussions Github, Jira, Notion, etc. ?
+- Tag dans les tâches
+- Issues
 
 ### Le code
 #### Où héberger le code ?
+- Organisation 10% ?
+- Sinon repo perso
+
 #### Comment gérer les branches git dans votre projet ?
+- une branche principale
+- branche par nouvel élément de la pipeline
 
 ### Les données
 #### Comment partager des fichiers et des données ?
+- OTA déjà sur github
+
 #### Où héberger les éventuelles bases de données ?
+- 
 
 ### Retour sur l'infrastructure
 #### Où héberger quoi ? 
