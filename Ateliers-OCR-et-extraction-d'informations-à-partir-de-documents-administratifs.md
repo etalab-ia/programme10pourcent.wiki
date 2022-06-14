@@ -47,6 +47,10 @@
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet.*
 
 ### Qu'est-ce qui a déjà été fait ? 
+- Modèles d'extraction d'info pour les cartes d'identité, les bulletins de salaire : https://github.com/etalab-ia/ocr-xtract 
+- Travaux sur l'extraction de données tableaux avec OpenCV (pas encore de code publié)
+- NER : Spacy, FlauBERT, 
+
 ### Avez-vous connaissance de répertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
 - Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
@@ -85,7 +89,7 @@ Méthodo testées :
 
 ### A tester 
 
-DocSegTR : https://arxiv.org/pdf/2201.11438.pdf
+DocSegTR : https://arxiv.org/pdf/2201.11438.pdf / https://github.com/biswassanket/DocSegTr
 CrossDomain Document Object Detection : https://arxiv.org/abs/2003.13197 
 Footnote mark detection : pas de lib Python à notre connaissance 
 
