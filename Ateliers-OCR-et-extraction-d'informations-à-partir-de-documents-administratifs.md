@@ -140,24 +140,28 @@ Franck: extraction d'info de brevets
 Traiter un cas d'usage d'extraction d'infos en faisant une pipeline de bout en bout, incluant une solution d'annotation (éventuellement avec l'active learning). 
 Documenter les outils nécessaires, la méthodo, pour que ce soit transposable à d'autres cas d'usages. 
 
-Données sources potentielles: 
-- rapports de recommandations de bonnes pratiques de la HAS (open data)
-- contrats de session de l'INPI (partiellement en open data)
-- fiches de postes de la DGGN (à vérifier si disponibles et partageables par JBF)
 
 #### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) : _TO DO_
 #### Les jalons intermédiaires (tests, développements, etc.): 
-- Jalon "notre premier jalon" : nature et description
-- Jalon "nos premiers tests" : 
-- Jalon "notre deuxième jalon" : nature et description
-- ...
+- Benchmark des solutions d'annotation open source pour l'annotation des structures de documents. Au préalable, lister les fonctionnalités requises pour le projet (voir le giude d'annotation d'Etalab : https://guides.etalab.gouv.fr/annotation/#introduction-pourquoi-annoter )
+- Prétraitement d'images (rotation, passage en niveau de gris, jeux sur les contrastes, etc.)
+- Segmentation de PDF scannés avec OpenCV (explorer d'autres solutions: DocSegTr, Doctr)
+- Segmentation de PDF numérisés avec Grobid (explorer d'autres solutions)
+- Définir un cas d'usage et un schéma d'annotation associé (partager un guide entre tous les membres du projet)
+- Question du choix entre une segmentation graphique ou une segmentation par mots clés dans le texte (ou combiner les 2 méthodes comme avec le modèle LayoutLM) à étudier 
+- Entrainer un modèles sur les données annotées 
+
 
 #### Les premiers "quick wins" par lesquels nous voulons commencer
-- ...
+- App OCR + aide à la vérification : reprendre le code de l'INPI + implémenter l'OCR avec une solution Open source (tester OCRmyPDF, ex https://github.com/etalab-ia/pdf_api )
+- Rassembler les sources de données open data et utiles au projet 
+
 
 ### Les sources de données envisagées (en phase d'entraîment, de tests, de production, etc.)
--
--
+- rapports de recommandations de bonnes pratiques de la HAS (open data)
+- contrats de session de l'INPI (partiellement en open data)
+- fiches de postes de la DGGN (à vérifier si disponibles et partageables par JBF)
+- PDF des déclarations de la HATVP
 
 ### Les technologies envisagées
 - python3 / R / etc.
@@ -166,7 +170,7 @@ Données sources potentielles:
 - BDD ..., index ..., ETL ..., etc.
 
 ### L'infrastructure requise
-- ...
+- Onyxia
 
 ### Des remarques sur la maintenance à long terme de la solution envisagée ?
 - ...
@@ -177,17 +181,24 @@ _Le but de cet atelier est de réfléchir aux canaux de travail collaboratif que
 
 ### Communication interne :
 #### Quel canaux de communication allez-vous utiliser préférentiellement ? Tchap, mails, etc. ?
+Salon Tchap "Projet_ocr_extract"
 
 ### Planification
 #### Comment gérer les tâches et les TO-DO ? Issues et discussions Github, Jira, Notion, etc. ?
+GitHub
 
 ### Le code
 #### Où héberger le code ?
+Repo Etab IA : 
+OCaRIA
+sOCRatext
+
 #### Comment gérer les branches git dans votre projet ?
 
 ### Les données
-#### Comment partager des fichiers et des données ?
+
 #### Où héberger les éventuelles bases de données ?
+Onyxia (espace de stockage partagé)
 
 ### Retour sur l'infrastructure
 #### Où héberger quoi ? 
