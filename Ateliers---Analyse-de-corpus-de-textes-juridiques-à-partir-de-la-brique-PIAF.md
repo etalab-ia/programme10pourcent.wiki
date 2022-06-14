@@ -128,6 +128,8 @@ _/!\ Pas de données annotées, donc pas de moyen de mesurer la qualité du rés
     - Permettrait l'ajout d'une métrique
     - Permettrait d'ajouter un module data augmentation
 - Cas d'usage type ? 
+- "Améliorer" PIAF => nécessiterait beaucoup d'annotations ?
+- Reproduire Usable Privacy => quelle partie ?
 
 ### Les sources de données envisagées (en phase d'entraînement, de tests, de production, etc.)
 - Open Terms Archive
