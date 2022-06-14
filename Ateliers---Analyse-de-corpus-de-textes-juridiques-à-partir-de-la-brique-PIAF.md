@@ -114,20 +114,23 @@ La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr êtr
 _/!\ Pas de données annotées, donc pas de moyen de mesurer la qualité du résultat ..?_
 
 #### Les jalons intermédiaires (tests, développements, etc.): 
+- Contact avec le porteur de projet
 - Preprocessing des .md (5/6 fichiers de base), 
 - Transformation en documents utilisables par Haystack
 - Développement de la pipeline Haystack utilisant Piaf
 - Page web de résultats using [piaf agent](https://github.com/etalab-ia/piaf_agent)
     - OU notre propre Streamlit pour ajouter un bouton "Etes-vous satisfait de la réponse ?" pour évaluer l'outil
 - Preprocess l'ensemble des CGU et store dans une BDD
+
+#### Questions en suspend, à poser au porteur de projet
 - Annotations sur CGU ? Si porteur de projet (pour validation)
+- Appel à la communauté Open Terms Archive pour annotations ?
+    - Permettrait l'ajout d'une métrique
+    - Permettrait d'ajouter un module data augmentation
+- Cas d'usage type ? 
 
-#### Les premiers "quick wins" par lesquels nous voulons commencer
-- ...
-
-### Les sources de données envisagées (en phase d'entraîment, de tests, de production, etc.)
+### Les sources de données envisagées (en phase d'entraînement, de tests, de production, etc.)
 - Open Terms Archive
--
 
 ### Les technologies envisagées
 - python3
