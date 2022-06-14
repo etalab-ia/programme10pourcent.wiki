@@ -296,7 +296,10 @@ Utilisation de tables intermédiaires peu volumineuses pour alléger les calculs
 #### Où héberger quoi ? 
 Code : GH
 Données intermédiaires : Stockage datalab
+L'API : SSPCloud
 
 #### Avez-vous besoin de soutien infra ?
+
+Pas à court terme, mais on garde en tête l'opportunité d'appeler à l'aide.
 
 _S'il vous reste du temps, vous pouvez commencer à mettre en place ces outils (un salon Tchap a déjà été créé pour chacun des projets), et comment à vous répartir des tâches, et pourquoi pas mettre à jour votre calendrier prévisionnel en conséquence._
