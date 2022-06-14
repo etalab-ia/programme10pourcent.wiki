@@ -19,6 +19,18 @@
 
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 - Dans votre administration 
+- DGGN : extraction de données (profils/compétences/infos annexes
+
+- HAS : rapports de recommandations (en open data)
+- PDF/ua : on peut utiliser PDFminer pour les transposer en de la données structurée qui ressemble html avec des balises
+- D'autres PDF sont numériques mais pas sous ce format  
+A extraire des PDF: un PDF traite d'un médicament, bonnes pratiques à extraire par document. 
+But intermédiaire : extraire les recommandations pour indexer les documents dans ES et avoir un moteur de recherche dans les documents. 
+But à la fin: vérifier dans le SNDS si les bonnes pratiques sont suivies ou pas. 
+
+- INPI : contrats de session en PDF (rendus publics uniquement lorsqu'il n'y a pas de données personnelles), contrôler que les numéros saisis dans le front office sont les même que ceux des contrats. OCRiser les PDF et aller chercher les numéros. Solution Abbyy (solution propriétaire spécialisée dans le scan de factures). Partie extraction d'info avec regex (numéro à extraire donc règles simples).
+Besoins en extraction d'info sur les inscriptions aux registres: numéros de brevets, marques, etc et identifier les intervenants. Ce sont des documents publiés avec certaines info 
+Flouter les documents PDF pour retirer les éléments à caractères personnels (repérer les titres d'identité
 
 - Apparier des postes / candidats 
 
