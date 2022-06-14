@@ -107,6 +107,7 @@ Méthodo testées :
 DocSegTR : https://arxiv.org/pdf/2201.11438.pdf / https://github.com/biswassanket/DocSegTr
 CrossDomain Document Object Detection : https://arxiv.org/abs/2003.13197 
 Footnote mark detection : pas de lib Python à notre connaissance 
+Grobid et l'application de Grobid par Allen Institude : https://scia11y.org/ 
 
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
@@ -130,9 +131,20 @@ Hermann : OCRiser nombres et textes (en francais tesseract ocrise moins bien les
 Franck: extraction d'info de brevets 
 
 
+
+
 #### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : _TO DO_
 
 ### Le livrable final 
+
+Traiter un cas d'usage d'extraction d'infos en faisant une pipeline de bout en bout, incluant une solution d'annotation (éventuellement avec l'active learning). 
+Documenter les outils nécessaires, la méthodo, pour que ce soit transposable à d'autres cas d'usages. 
+
+Données sources potentielles: 
+- rapports de recommandations de bonnes pratiques de la HAS (open data)
+- contrats de session de l'INPI (partiellement en open data)
+- fiches de postes de la DGGN (à vérifier si disponibles et partageables par JBF)
+
 #### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) : _TO DO_
 #### Les jalons intermédiaires (tests, développements, etc.): 
 - Jalon "notre premier jalon" : nature et description
