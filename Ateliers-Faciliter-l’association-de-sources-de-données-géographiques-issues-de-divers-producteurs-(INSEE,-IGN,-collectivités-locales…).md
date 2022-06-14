@@ -76,7 +76,7 @@ discrétionnaire.
 
 ## 1️⃣ Qu'est-ce qui a déjà été fait ? {#recensement}
 
-### Recensement des sources et des API:
+### 1. Recensement des sources et des API:
 
 Les posts web où on a des infos sur les sources dispos:
 
@@ -106,19 +106,22 @@ La Poste, dispo sur
 pas directement les contours de communes. 
 C'est donc pas un supracommunal mais un zonage alternatif. 
 
-Remarque: La BAN donne une adresse (x,y) : associée à la fois
+> 💭 __Remarque__: La BAN donne une adresse _(x,y)_ : associée à la fois
 au code postal et au code commune
 
 ### Shapefiles de l'IGN.
 
-AdminExpress (nouveau nom
-geofla), API de l'IGN sur geoservices: département,
+- `AdminExpress`(nouveau nom
+geofla)
+- API de l'IGN sur geoservices:
+
+Accès aux niveaux : département,
 région, EPCI, commune, canton.
 
 Données fournies par un `.shp`en 2154. Enjeu du 
-format: geoJSON de plus en plus adapté
+format: `geoJSON` de plus en plus adapté
 
-Il y a les DROM mais pas les TOM.
+> ⚠️ **Warning**: Il y a les DROM mais pas les TOM.
 Pour les TOM,
 où trouve-t-on les shapefiles officiels ?
 
@@ -155,7 +158,7 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - https://corruss.gitlab.io/pitoolbox/reference/plot_map.html
 
 
-## Outils
+## 2. Outils
 
 - COGugaison
 - COGiter
@@ -165,24 +168,34 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - datawrapper
 - flourish
 
-## Personnes
+# 2️⃣ Recensement des personnes
+
+Les personnes de la stat publique:
 
 - Charlotte
 - Kim A.
 - François S.
 - Lionel C.
 - Sébastien N.
+- Juliette et Mael
+
+Les personnes de l'administration:
 - Julien J.
 - ANCT
 - Forum 
 - Nicolas Berthelot (IGN)
-- juliette et mael
 - Thomas Gratier (Etalab)
 
+Les autres personnes:
 
-### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
+- Hugues Pecout
+- Ronan Ysebeart
 
-- recensement de l'existant afin de minimiser la production de nouveau code
+⚠️ Faire un mail type, ce sera utile
+
+## 3️⃣ Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
+
+- Recensement de l'existant afin de minimiser la production de nouveau code
     - récolter le besoin utilisateur
     - contacter des experts pour bien lister de manière exhaustive
     - comparer les solutions existantes, avantages et défauts respectifs
@@ -190,8 +203,8 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - utiliser des standards (projection, encodage)
 - objectifs : API rapide, facile d'utilisation et bien documentée
 
-
-# Atelier 3 : "Travail sur les livrables attendus à la fin du programme et la méthodologie à utiliser" (2 heures)
+----------------
+# Atelier 3️⃣ "Travail sur les livrables attendus à la fin du programme et la méthodologie à utiliser"
 
 Journée: lister les éléments à présenter aux gens (quasi un mail type)
 
