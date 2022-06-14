@@ -74,16 +74,18 @@ discrétionnaire.
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
-## 2.1. Qu'est-ce qui a déjà été fait ? {#recensement}
+## 1️⃣ Qu'est-ce qui a déjà été fait ? {#recensement}
 
-## Recensement des sources et des API:
+### Recensement des sources et des API:
+
+Les posts web où on a des infos sur les sources dispos:
 
 - https://cartonumerique.blogspot.com/p/les-donnees.html
 - https://www.data.gouv.fr/fr/pages/donnees-geographiques/
 
-### COG
+### Le COG
 
-1. COG: purement noms de commune, identifiants
+COG: purement noms de commune, identifiants
 
 * COG : insee.fr et référencé sur data.gouv
     + Identifié comme un des neufs jeux de données stratégiques de l'open-data par le service public de la donnée).
@@ -93,15 +95,18 @@ discrétionnaire.
     + Disponible par l'API données locales
     + SPARQL 
 
-⚠️ les EPCI sont à cheval sur plusieurs départements
+⚠️ les EPCI sont à cheval sur plusieurs départements. A priori pas un souci de prendre
+comme niveau d'analyse fondamental la commune (on verra plus tard pour le 
+niveau infracommunal)
 
 ### Base des codes postaux
 
-La poste, dispo sur
+La Poste, dispo sur
 `data.gouv`. Peut être la galère car recoupe
-pas directement les contours de communes
+pas directement les contours de communes. 
+C'est donc pas un supracommunal mais un zonage alternatif. 
 
-BAN: donne une adresse (x,y) : associée à la fois
+Remarque: La BAN donne une adresse (x,y) : associée à la fois
 au code postal et au code commune
 
 ### Shapefiles de l'IGN.
