@@ -7,7 +7,7 @@
 ### Présentation des membres de l'équipe 
 - Pour chaque participant: Nom, Prénom, Administration
 
-- Herman Woehrel: DTNUM, data scientist
+- Hermann Woehrel: DTNUM, data scientist
 - Pavel Soriano: HAS, data scientist
 - Jean-Baptiste Delfau: DGGN, data scientist
 - Fabrice Jourdan: DNUM du Ministère de l'Intérieur, data scientist
