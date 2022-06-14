@@ -270,33 +270,34 @@ Tchap pour le début, puis si l'ampleur du projet le requiert, basculement sur S
 ### Planification
 #### Comment gérer les tâches et les TO-DO ? Issues et discussions Github, Jira, Notion, etc. ?
 
-Issues sur GitHub par habitude professionnelle. Gestion des TO-DO sur GitHub également. 
+Issues sur GitHub par habitude professionnelle. Gestion des TO-DO sur GitHub également, via les tasks dans les Issues. 
 
 ### Le code
 #### Où héberger le code ?
 
-GitHub, ne pas oublier de le mettre sous licence Open Source.
+GitHub, le dépôt est déjà créé : https://github.com/InseeFrLab/cartogether.
 
 #### Comment gérer les branches git dans votre projet ?
 
-Fonctionnement par branche uniquement par pull request.
+Fonctionnement par branche uniquement, via les pull requests.
 Puis discussions, et seulement suite à validation interne produire une merge en master.
 
 ### Les données
 #### Comment partager des fichiers et des données ?
 
-Stockage du datalab S3.
-Interfacer avec cargo ? 
+Stockage du SSP Cloud.
 
 #### Où héberger les éventuelles bases de données ?
-Éviter de passer par des BDD pour alléger la solution de transmission de l'info. Exploitation de fichiers plats, et traitement interne.
-Utilisation de tables intermédiaires peu volumineuses pour alléger les calculs, stockage via le datalab. 
+
+Éviter de passer par des BDD pour alléger la solution de transmission de l'info et ne pas rajouter de nouvelles sources. Exploitation de fichiers plats. Utilisation de tables intermédiaires pour réduire les temps d'accès des requêtes, stockées également sur le SSP Cloud. 
 
 ### Retour sur l'infrastructure
+
 #### Où héberger quoi ? 
-Code : GH
-Données intermédiaires : Stockage datalab
-L'API : SSPCloud
+
+Code : https://github.com/InseeFrLab/cartogether
+Données intermédiaires : Stockage SSP Cloud
+L'API : déploiement sur le SSP Cloud pour le POC. Transition vers une infrastructure de production si succès du projet.
 
 #### Avez-vous besoin de soutien infra ?
 
