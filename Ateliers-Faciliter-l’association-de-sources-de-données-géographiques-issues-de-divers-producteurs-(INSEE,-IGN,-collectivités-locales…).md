@@ -243,6 +243,8 @@ catalogue
 - notre code en python
 - api appelée dans langage désiré
 
+Langage de dev de l'API : on se résrve le choix plus tard
+
 ### L'infrastructure requise
 
 - SSPCloud pour hébergement de l'aPI
