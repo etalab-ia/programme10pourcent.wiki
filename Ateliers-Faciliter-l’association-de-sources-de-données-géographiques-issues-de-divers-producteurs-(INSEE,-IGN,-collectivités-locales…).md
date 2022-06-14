@@ -71,6 +71,8 @@ discrétionnaire.
     + Disponible par l'API données locales
     + SPARQL 
 
+⚠️ les EPCI sont à cheval sur plusieurs départements
+
 ### Base des codes postaux
 
 La poste, dispo sur
@@ -109,8 +111,9 @@ Code en JavaScript.
 
 ### Shapefile des données carroyées
 
-Pas un zonage d'étude, plus compliqué à court terme
+Pas un zonage d'administratif plus compliqué à court terme
 
+Autres zonages d'étude: aire attraction des villes
 
 ### Cadastre
 
@@ -158,14 +161,53 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - objectifs : API rapide, facile d'utilisation et bien documentée
 
 
-## Atelier 3 : "Travail sur les livrables attendus à la fin du programme et la méthodologie à utiliser" (2 heures)
+# Atelier 3 : "Travail sur les livrables attendus à la fin du programme et la méthodologie à utiliser" (2 heures)
+
+Journée: lister les éléments à présenter aux gens (quasi un mail type)
+
+## Calendrier
+
+On commence par la phase de prospection
+
+1️⃣ Recensement des sources et des solutions opensource : 
+     + Horizon: mois juin
+     + Output: un `markdown` édité de manière collaborative listant les sources brutes (déjà en 
+parti fait mais pas oublier de lister les années/millésimes dispos)
+et les codes/packages dispos en open-source. 
+Pour les codes pas dispo en opensource mais reçu par mail, on pourrait demander
+l'autorisation aux auteurs de mettre dans un petit dossier github
+
+On rentre en phase de développement
+
+2️⃣ Code pour valoriser ce catalogue: temps de développement qui dépend en opensource
+
+Les critères pour arbitrer entre deux codes faisant la même chose:
+
+- vitesse
+- flexibilité
+- documentation
+
+On essaye de fournir un code qui donne un produit normalisé:
+
+- input
+- output
+
+On commencerait par deux granularités fondamentales qui ne correspondent pas:
+
+- niveau communal: matching au COG --> permettra les zonages supracommunaux. Commune enclavée: comment c'est géré par l'IGN ? 
+- niveau code postal: sources la poste: pas sûr dispo toutes les années ? 
+
+3️⃣ Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
+
+4️⃣ Sites avec interface de filtre: plus compliqué mais une première version pourrait être tentée
 
 _L'objectif de cet atelier est de déterminer au sein de chaque groupe les jalons opérationnels de votre projet, ainsi que la production qui constituera le rendu majeur du projet.
 Par exemple, un jalon peut être la mise en place d'une infrastructure, le développement d'un produit intermédiaire (documentation, API, logiciel, base de données, etc.), une contribution à un produit libre déjà existant, la réalisation d'une batterie de tests, etc.
 La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr être complétée etr évoluer au fil des projets, l'objectif de cette séance est de se donner un premier guide pour structurer les collaborations._
 
-### Les parties prenantes du projet
+## Les parties prenantes du projet
 #### Qui contribue au projet (noms et principales compétences) ? _TO DO_
+
 #### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : _TO DO_
 
 ### Le livrable final 
