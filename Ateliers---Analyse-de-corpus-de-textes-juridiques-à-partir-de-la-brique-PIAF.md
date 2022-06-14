@@ -101,35 +101,40 @@ Par exemple, un jalon peut être la mise en place d'une infrastructure, le déve
 La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr être complétée etr évoluer au fil des projets, l'objectif de cette séance est de se donner un premier guide pour structurer les collaborations._
 
 ### Les parties prenantes du projet
-#### Qui contribue au projet (noms et principales compétences) ? _TO DO_
-#### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : _TO DO_
+#### Qui contribue au projet (noms et principales compétences) ? 
+- Programme 10%
+
+#### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : 
+- Matti Schneider, Open Terms Archive, mise à disposition des données
 
 ### Le livrable final 
-#### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) : _TO DO_
+#### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) : 
+- Démonstrateur haystack/piaf sur les CGU
+
+_/!\ Pas de données annotées, donc pas de moyen de mesurer la qualité du résultat ..?_
+
 #### Les jalons intermédiaires (tests, développements, etc.): 
-- Jalon "notre premier jalon" : nature et description
-- Jalon "nos premiers tests" : 
-- Jalon "notre deuxième jalon" : nature et description
-- ...
+- Preprocessing des .md, 
+- Transformation en documents utilisables par Haystack
+- Développement de la pipeline Haystack utilisant Piaf
+- Page web de résultats using [piaf agent](https://github.com/etalab-ia/piaf_agent)
+- Annotations sur CGU ? Si porteur de projet (pour validation)
 
 #### Les premiers "quick wins" par lesquels nous voulons commencer
 - ...
 
 ### Les sources de données envisagées (en phase d'entraîment, de tests, de production, etc.)
--
+- Open Terms Archive
 -
 
 ### Les technologies envisagées
-- python3 / R / etc.
-- bibliothèques ...
-- framework web ...
-- BDD ..., index ..., ETL ..., etc.
+- python3
+- [SSPCloud](https://datalab.sspcloud.fr/)
 
-### L'infrastructure requise
-- ...
 
 ### Des remarques sur la maintenance à long terme de la solution envisagée ?
-- ...
+- Nécessite feed des données OTA plutôt qu'un dump
+
 
 ------------
 ## Atelier 4 : "Recensement des besoins techniques (canal tchap ? repo git ? besoin d’infra ?)" (1 heure)
