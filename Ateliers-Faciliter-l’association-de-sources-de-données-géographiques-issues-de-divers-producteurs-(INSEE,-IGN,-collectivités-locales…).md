@@ -197,8 +197,8 @@ On essaye de fournir un code qui donne un produit normalisé:
 
 On commencerait par deux granularités fondamentales qui ne correspondent pas:
 
-- niveau communal: matching au COG --> permettra les zonages supracommunaux. Commune enclavée: comment c'est géré par l'IGN ? 
-- niveau code postal: sources la poste: pas sûr dispo toutes les années ? 
+- niveau communal: matching au COG --> permettra les zonages supracommunaux. Commune enclavée: comment c'est géré par l'IGN ? juillet
+- niveau code postal: sources la poste: pas sûr dispo toutes les années ?  août
 
 Dans les fonctions niveau utilisateur:
 
@@ -224,13 +224,15 @@ objectif mi-octobre fin novembre
 output:
 
 - intermédiaire: shapefiles en cache sous S3 pour accélérer les téléchargements et/ou 
-changements de format
+changements de format (caché à l'utilisateur)
 - final: API requêtée par l'utilisateur
 
-Reste en 2154 mais à documenter
+Shapefiles reste en 2154 mais à documenter
+
+Output de l'API: un fichier. Mais problème des .shp avec leurs 4 fichiers ?
 
 
-#### Les premiers "quick wins" par lesquels nous voulons commencer
+### Les premiers "quick wins" par lesquels nous voulons commencer
 
 catalogue
 
@@ -242,10 +244,17 @@ catalogue
 - api appelée dans langage désiré
 
 ### L'infrastructure requise
-- ...
+
+- SSPCloud pour hébergement de l'aPI
+- SSPCloud pour stockage des output intermédiaures
+- SSPCloud pour faire du python 😎 
 
 ### Des remarques sur la maintenance à long terme de la solution envisagée ?
-- ...
+
+Code maintenu par des bénévoles, _best effort_. 
+
+hébérgement sur sspcloud et mainteneurs bénévoles. A long terme, il faudrait
+une reprise institutionnelle (IGN ou Insee)
 
 ------------
 ## Atelier 4 : "Recensement des besoins techniques (canal tchap ? repo git ? besoin d’infra ?)" (1 heure)
