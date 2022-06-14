@@ -1,5 +1,5 @@
 ----------
-# Atelier 1 : "Définition des besoins et cadrage des objectifs finaux"
+# Atelier 1️⃣ "Définition des besoins et cadrage des objectifs finaux"
 
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
@@ -45,22 +45,28 @@ du projet
 
 ## 4️⃣ Quels objectifs on se donne à fin novembre ? 
 
-1. Recensement des sources et des solutions opensource : Peut aller assez vite
-2. Code pour valoriser ce catalogue: temps de développement qui dépend en opensource
-3. Packagisation ou APIfication de ce code: relativement rapide si le code est resté simple et propre
-4. Sites avec interface de filtre: plus compliqué mais une première version pourrait être tentée
+1. Recensement des sources et des solutions opensource : 
+     + Peut aller assez vite
+2. Code pour valoriser ce catalogue:
+     + temps de développement qui dépend de la phase de prospective/recensement
+3. Packagisation ou APIfication de ce code:
+     + relativement rapide si le code est resté simple et propre
+4. Sites avec interface de filtre:
+     + plus compliqué mais une première version pourrait être tentée
 
 Fonctionnement par petits jalons avec des objectifs 
-graduels
+graduels. Plus d'éléments sur le calendrier 👇 
+ou la méthode de travail 👇 
 
-## 1.5. Peut-on définir des indicateurs de succès ? Lesquels ? 
+## 5️⃣ Peut-on définir des indicateurs de succès ? Lesquels ? 
 
 - Nombre de réutilisations ou téléchargement est prématuré. 
 
 - A ce stade de projet, pas d'indicateur évident. On va la jouer 
 discrétionnaire.
 
-# Atelier 2: "Etat des lieux de l'existant" (1 heure)
+-----------------
+# Atelier 2️⃣ "Etat des lieux de l'existant" (1 heure)
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet. *
 
