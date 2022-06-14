@@ -61,7 +61,10 @@ Flouter les documents PDF pour retirer les éléments à caractères personnels 
 ### Qu'est-ce qui a déjà été fait ? 
 - Modèles d'extraction d'info pour les cartes d'identité, les bulletins de salaire : https://github.com/etalab-ia/ocr-xtract 
 - Travaux sur l'extraction de données tableaux avec OpenCV (pas encore de code publié)
-- NER : Spacy, FlauBERT, 
+- NER : Spacy, FlauBERT
+- App d'OCRisation de PDF avec la librairie OCRmyPDF: https://github.com/etalab-ia/pdf_api 
+- INPI : app de recherche dans un PDF image, utilise la librairie Fitz (https://pymupdf.readthedocs.io/en/latest/module.html )
+
 
 ### Avez-vous connaissance de répertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
@@ -117,6 +120,16 @@ La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr êtr
 
 ### Les parties prenantes du projet
 #### Qui contribue au projet (noms et principales compétences) ? _TO DO_
+
+Pavel: travailler sur l'extraction des entêtes / structure d'un document. Grobid. Faire une pipeline d'entrainement d'un modèle Grobid sur des documents qui ne soient pas des papiers scientifiques. Pourrait s'appliquer aux documents scientifiques. 
+
+L'interface développée de l'INPI serait utile pour permettre à l'utilisateur de valider visuellement les données extraites. 
+
+Hermann : OCRiser nombres et textes (en francais tesseract ocrise moins bien les nombres). Refaire l'app de l'INPI avec OCRmyPDF (ou autre solition d'OCR open source)
+
+Franck: extraction d'info de brevets 
+
+
 #### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : _TO DO_
 
 ### Le livrable final 
