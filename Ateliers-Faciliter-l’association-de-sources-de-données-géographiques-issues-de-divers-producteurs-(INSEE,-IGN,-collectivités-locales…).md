@@ -1,5 +1,9 @@
+Notes issues des ateliers du 13 et 14 juin 2020:
+
+- [Atelier 1️⃣ "Définition des besoins et cadrage des objectifs finaux"](#atelier1)
+
 ----------
-# Atelier 1️⃣ "Définition des besoins et cadrage des objectifs finaux"
+# Atelier 1️⃣ "Définition des besoins et cadrage des objectifs finaux" {#atelier1}
 
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
