@@ -99,19 +99,24 @@ HTR (Handwritten text recognition) : pourrait être intéressant mais déprioris
 * LayoutLMv2
 * Tika 
 * Camelot : PDF numérisé (ne marche pas pour des PDF images). Nécessite d'installer Poppler (plutôt que GoScript) 
-NER: CamemBERT, FLAUBERT, Spacy (le modèle pré-entrainé ne marche pas bien sur des documents spécifiques)
-Coreference : AllenNLP
-Analyses sémantiques : Bee4Sense (pas open source, pas terrible selon JBD), NOOJ
+
+#### NER : 
+CamemBERT, FLAUBERT, Spacy (le modèle pré-entrainé ne marche pas bien sur des documents spécifiques)
+
+#### Coreference : 
+AllenNLP
+
+#### Analyses sémantiques :
+Bee4Sense (pas open source, pas terrible selon JBD), NOOJ
 
 ElasticSearch (suite ELK plus python) pour du stockage de documents (son identifiant, son texte extrait, ses métadonnées)
 
-Méthodo testées : 
+#### Méthodologies testées : 
 * Recherche d'information dans un texte à partir d'un dictionnaire : Spacy - PhraseMatcher
 * Extraction par pattern (RegExp)
 
 #### Annotation 
 * LabelStudio 
-* Rubrix -> active learning 
 * Doccano 
 
 ### A tester 
@@ -120,7 +125,7 @@ DocSegTR : https://arxiv.org/pdf/2201.11438.pdf / https://github.com/biswassanke
 CrossDomain Document Object Detection : https://arxiv.org/abs/2003.13197 
 Footnote mark detection : pas de lib Python à notre connaissance 
 Grobid et l'application de Grobid par Allen Institude : https://scia11y.org/ 
-
+Rubrix : annotation 
 
 ### Faire un synthèse de l'atelier, en résumant l'état des lieux et en listant les solutions à tester à l'avenir 
 
@@ -141,8 +146,6 @@ L'interface développée de l'INPI serait utile pour permettre à l'utilisateur 
 Hermann : OCRiser nombres et textes (en francais tesseract ocrise moins bien les nombres). Refaire l'app de l'INPI avec OCRmyPDF (ou autre solition d'OCR open source)
 
 Franck: extraction d'info de brevets 
-
-
 
 
 #### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : _TO DO_
