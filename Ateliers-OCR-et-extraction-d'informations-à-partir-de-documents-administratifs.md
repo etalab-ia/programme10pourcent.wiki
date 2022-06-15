@@ -5,7 +5,7 @@
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
 ### Présentation des membres de l'équipe 
-- Pour chaque participant: Nom, Prénom, Administration
+#### Pour chaque participant: Nom, Prénom, Administration
 
 - Hermann Woehrel: DTNUM, data scientist
 - Pavel Soriano: HAS, data scientist
