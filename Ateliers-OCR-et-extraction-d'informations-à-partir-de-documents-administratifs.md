@@ -15,39 +15,51 @@
 - Théo Zangato : Labo BI du Ministère des Armées, data scientist
 - Julie Mordacq : Labo BI du Ministère des Armées, data scientist
 - Alix Mansueto : Labo BI du Ministère des Armées, data scientist
+- Franck Dazin : INPI, data scientist 
 
 
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
-- Dans votre administration 
-- DGGN : extraction de données (profils/compétences/infos annexes
 
-- HAS : rapports de recommandations (en open data)
+####  DGGN : 
+- extraction de données des CV afin d'alimenter un SIRH 
+- extraction de données (profils/compétences/infos annexes) des fiches de postes afin d'apparier des postes / candidats 
+
+#### Ministère des Armées 
+- Extraction de tableaux dans des documents (afin de faire des synthèse pour de la veille antiterrorsite)
+- Extraction de données de fiches de postes pour faire une cartographie de compétences 
+
+#### HAS : 
+Extraction de bonnes pratiques des rapports de recommandations (en open data, PDF numériques)
 - PDF/ua : on peut utiliser PDFminer pour les transposer en de la données structurée qui ressemble html avec des balises
 - D'autres PDF sont numériques mais pas sous ce format  
 A extraire des PDF: un PDF traite d'un médicament, bonnes pratiques à extraire par document. 
-But intermédiaire : extraire les recommandations pour indexer les documents dans ES et avoir un moteur de recherche dans les documents. 
-But à la fin: vérifier dans le SNDS si les bonnes pratiques sont suivies ou pas. 
+But intermédiaire : extraire les recommandations pour indexer les documents dans Elastic Search et avoir un moteur de recherche dans les documents. 
+But final: vérifier via le SNDS si les bonnes pratiques sont suivies ou pas. 
 
-- INPI : contrats de session en PDF (rendus publics uniquement lorsqu'il n'y a pas de données personnelles), contrôler que les numéros saisis dans le front office sont les même que ceux des contrats. OCRiser les PDF et aller chercher les numéros. Solution Abbyy (solution propriétaire spécialisée dans le scan de factures). Partie extraction d'info avec regex (numéro à extraire donc règles simples).
+#### INPI : 
+contrats de session en PDF (rendus publics uniquement lorsqu'il n'y a pas de données personnelles), contrôler que les numéros saisis dans le front office sont les même que ceux des contrats. OCRiser les PDF et aller chercher les numéros. Solution Abbyy (solution propriétaire spécialisée dans le scan de factures). Partie extraction d'info avec regex (numéro à extraire donc règles simples).
 Besoins en extraction d'info sur les inscriptions aux registres: numéros de brevets, marques, etc et identifier les intervenants. Ce sont des documents publiés avec certaines info 
 Flouter les documents PDF pour retirer les éléments à caractères personnels (repérer les titres d'identité
 
-- Apparier des postes / candidats 
 
-- Avez-vous connaissance d'autres administrations ayant ce type de besoin ? 
 ### Les changements apportés par la solution qui vont résoudre le problème
+
 ### Cadrage des objectifs finaux : 
-- Périmètre 
-- Ce qui ne rentre pas dans le périmètre 
-- Quels objectifs on se donne à fin novembre ? 
+
+#### Périmètre 
+On se concentre sur des documents en français au vu des cas d'usages pressentis
+#### Ce qui ne rentre pas dans le périmètre 
+HTR (Handwritten text recognition) : pourrait être intéressant mais dépriorisé dans un premier temps
+
+#### Quels objectifs on se donne à fin novembre ? 
 
 - Brique OCR (inclu le prétraiement en lien avec la qualité de l'image)
-- Brique de compréhension de documents (comprendre la structure du doc (titres, chapitres, etc. )
+- Brique de compréhension de documents (comprendre la structure du doc (zones dans le document, titres, chapitres, etc. )
 - Extraction d'informations 
 - Enrichissement de documents avec des métadonnées 
 - Brique de corrections d'erreur 
 
-- Voyez-vous des compléments ou des modifications à apporter aux objectifs énoncés sur la page projet du site 10% ? 
+#### Voyez-vous des compléments ou des modifications à apporter aux objectifs énoncés sur la page projet du site 10% ? 
 
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
 
