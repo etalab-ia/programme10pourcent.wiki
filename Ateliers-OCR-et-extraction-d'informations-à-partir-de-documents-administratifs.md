@@ -109,6 +109,9 @@ AllenNLP
 #### Analyses sémantiques :
 Bee4Sense (pas open source, pas terrible selon JBD), NOOJ
 
+#### Text segmentation 
+* https://paperswithcode.com/dataset/textseg
+
 ElasticSearch (suite ELK plus python) pour du stockage de documents (son identifiant, son texte extrait, ses métadonnées)
 
 #### Méthodologies testées : 
