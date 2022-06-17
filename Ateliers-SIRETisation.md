@@ -9,6 +9,7 @@ Présentation des membres de l'équipe
 - Milena Suarez Castillo - Insee
 - Quentin Desrousseaux - Minstère de l'Economie - Bercy Hub
 - Pierre-Etienne Devineau - Lab IA DINUM
+- William Grison (à partir de l'atelier 3) - INPI
 
  1) Avoir une recherche nominale intelligente 
  2) Avoir une recherche multi-critères (noms, activité/secteur, géographie), avec des critères qui changent (seul le nom serait commun)
