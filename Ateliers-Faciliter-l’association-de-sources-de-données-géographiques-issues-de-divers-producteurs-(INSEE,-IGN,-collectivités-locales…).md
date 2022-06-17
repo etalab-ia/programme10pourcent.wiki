@@ -169,6 +169,7 @@ Difficile à court terme mais sera intéressant à réfléchir à moyen terme
 - Créacartes
 - datawrapper
 - flourish
+- https://github.com/etalab/geohisto
 
 ## 2️⃣ Recensement des personnes
 
