@@ -9,27 +9,26 @@
 - Est-ce un besoin de votre service ?
 - Si pertinent, à quelles autres services pourrait-on également apporter cette solution ?
 
-### Idéalement, quel impact aura la solution que vous visez ? Quelles difficultés résorbera-t-ellen, ou quelles nouvelles possibilités apportera-t-elle ?
+### Idéalement, quel impact aura la solution que vous visez ? Quelles difficultés résorbera-t-elle, ou quelles nouvelles possibilités apportera-t-elle ?
 
 ### Cadrage des objectifs finaux : 
 - Ce qui est dans le périmètre 
-- Ce qui est exclus du périmètre  
+- Ce qui est exclu du périmètre  
 - Quels objectifs d'ici l'été ? Quels objectifs d'ici la fin de la saison 2023 ?
-- Voyez-vous des compléments ou des modifications à apporter aux objecctifs énoncés sur la page projet du site 10% ? 
 
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
 
 ### Quelles sont les compétences clefs à réunir pour ce projet ?
 
-## Etat des lieux de l'existant
+## État des lieux de l'existant
 
 *Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet.*
 
 ### Qu'est-ce qui a déjà été fait ? 
-### Avez-vous connaissance de repertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
+### Avez-vous connaissance de répertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - Quel est l'apport de cette ressource au projet ? 
 - Est-elle utilisable telle quelle ou des modifications de code sont-elles nécessaires ? 
-- Eventuellement, prendre un peu de temps pour faire des recherches sur Internet
+- Éventuellement, prendre un peu de temps pour faire des recherches sur Internet
 ### Partage d'expérience 
 - Ce qui a été testé (qui aurait fonctionné ou non, sur tel ou tel cas d'usage)
 - Ce qui peut-être testé facilement ? (si possible, le tester dans cet atelier)
@@ -42,14 +41,13 @@
 
 _L'objectif de la suite de l'atelier est de déterminer au sein de chaque groupe les jalons opérationnels de votre projet, ainsi que la production qui constituera le rendu majeur du projet.
 Par exemple, un jalon peut être la mise en place d'une infrastructure, le développement d'un produit intermédiaire (documentation, API, logiciel, base de données, etc.), une contribution à un produit libre déjà existant, la réalisation d'une batterie de tests, etc.
-La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr être complétée etr évoluer au fil des projets, l'objectif de cette séance est de se donner un premier guide pour structurer les collaborations._
+La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr être complétée et évoluer au fil du projet, l'objectif de cette séance est de se donner un premier guide pour structurer les collaborations._
 
 ### Les parties prenantes du projet
-#### Qui contribue au projet (noms et principales compétences) ? _TO DO_
-#### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : _TO DO_
-
+#### Qui contribue au projet (noms et principales compétences) ? 
+#### Avec qui d'autre collaborer pour assurer la réussite du projet ? Pour chaque collaboration envisagée, indiquer la nature de la collaboration (partage de retours d'expériences, mise à disposition de données, écriture de code, etc.) : 
 ### Le livrable final 
-#### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) : _TO DO_
+#### Nature du livrable (documentation, API, logiciel, base de données, etc.) et description sommaire (technologies) : 
 #### Les jalons intermédiaires (tests, développements, etc.): 
 - Jalon "notre premier jalon" : nature et description
 - Jalon "nos premiers tests" : 
