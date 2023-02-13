@@ -26,7 +26,7 @@ Au préalable, quelques ressources sur PIAF et OpenTerms
 - Mémos et notes pour que les gendarmes puissent interroger la base documentaire qui régit leurs fonctions
 
 ### Les changements apportés par la solution qui vont résoudre le problème
-- 
+- 1
 
 ### Cadrage des objectifs finaux : 
 - Périmètre : CGU (et pré-plaintes si accès aux données possible) : 
