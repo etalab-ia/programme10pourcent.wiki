@@ -5,14 +5,60 @@
 *L'objectif de cet atelier est de co-construire les objectifs du projet, et de définir son périmètre avec les membres de l'équipe et décrire les usages potentiels.* 
 
 ### Présentation des membres de l'équipe 
-- Pour chaque participant: Nom, Prénom, Administration
+- Pour chaque participant:
+- TAISNE Benjamin Santé publique France
+- DUGEAI Colin - Min Transf Fonction Pulbique
+- FOUR Nathalie - Min affaires etrangeres 
+- GRUARIN Serena - Min affaires etrangeres 
+- LIBEAU David - cour de cassation
+- KERVELLA Gaelle  - Min Transf Fonction Pulbique
+
+
 ### A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 - Dans votre administration 
 - Avez-vous connaissance d'autres administrations ayant ce type de besoin ? 
+
+**Min Transf Fonction Pulbique. **
+Indicateur du deployement de differentes réformes. Réu dir cabinet, ministeres. Reu hebdo pour évaluer avancement.
+Solution actuellee : capture ecran outil interne (graph) + annotation des courbes => Chronophage 
+Solution temporaire : generation pdf avec les courbes de l'outil 
+Solution souhaitée : generer document editable avec les differents graphs.
+Utilisateurs : non technique => clic bouton
+
+Besoin 2 : automatisation publipostage type lettre postale 
+
+
+**Min affaires etrangeres**
+
+Bilan social annuel. Recceuil de graph (updaté tous les ans) 
+Solution acutelle : document word edité par chaque service puis remise en forme par service d'edition
+Pb : coquilles, cronophage. Pb de copiers collés
+Obj : creation nouveau rapport automatisé avec des BDD correspondantes. BDD en cours de construction 
+
+**cour de cassation**
+
+PSeudo décisions de justice. Traitement de avis de rapports (annexes & analyse des affaires)
+Obj : comment analyser ces productions 
+
+
+
+**Santé publique France **
+Generation de rapport reguliers
+Soluton actuelle : rmarkdows ou outils en voie d'expiration 
+
+Solution souhaitée : autonomie du métier dans sa production de rapports word
+
+
+
 ### Les changements apportés par la solution qui vont résoudre le problème
+
+
 ### Cadrage des objectifs finaux : 
 - Périmètre 
+Réorganisation d'elements pré crées dans une solution d'edition de texte
 - Ce qui ne rentre pas dans le périmètre 
+La création d'elements ex : graphiques
+
 - Quels objectifs on se donne à fin novembre ? 
 - Voyez-vous des compléments ou des modifications à apporter aux obctifs énoncés sur la page projet du site 10% ? 
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
