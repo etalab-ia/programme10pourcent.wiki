@@ -16,9 +16,9 @@
 ### Idéalement, quel impact aura la solution que vous visez ? Quelles difficultés résorbera-t-elle, ou quelles nouvelles possibilités apportera-t-elle ?
 Onboarding pour un nouvel arrivant. Un nouvel arrivant pourra se repérer plus rapidement. Un nouvel arrivant aura connaissance plus facilement des missions des services/bureaux d'à côté. Exemple, on rentre le sigle d'un service/département dans le "moteur de recherche" et on a connaissance facilement de ses missions, des profils et compétences de l'effectif qui constitue le bureau.
 
-### Cadrage des objectifs finaux : 
-- Ce qui est dans le périmètre 
-- Ce qui est exclu du périmètre  
+### Cadrage des objectifs finaux :
+- Le périmètre c'est un organigramme de l'ensemble des trois fonctions publiques. Le périmètre, c'est les trois fonctions publiques. L'objectif est de cartographier l'ensemble des profils/compétences/services, tout ce qui est disponible via l'organigramme fourni par la DILA et dispo sur data.gouv.fr et l'ensemble des données de la Place Emploi Public. A voir s'il existe un référentiel des métiers, un dictionnaire interministériel des compétences.
+- On exclu du périmètre tout ce qui n'est pas dispo dans les sources précédemment cités, pas de scraping de Linkedin ou autre. On ne va pas non plus chercher.
 - Quels objectifs d'ici l'été ? Quels objectifs d'ici la fin de la saison 2023 ?
 
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
@@ -63,8 +63,10 @@ La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr êtr
 - ...
 
 ### Les sources de données envisagées (en phase d'entraîment, de tests, de production, etc.)
--
--
+- Place de l'emploi publique, data.gouv.fr
+- organigramme de la DILA
+- référentiels des métiers
+- dictionnaire des métiers
 
 ### Les technologies envisagées
 - python3 / R / etc.
