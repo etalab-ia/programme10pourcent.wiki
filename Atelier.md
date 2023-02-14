@@ -14,7 +14,7 @@
 
 - Diffusion de données à un niveau fin en garantissant le secret statistique, que ce soit pour le public ou les réutilisateurs
 - Réutilisation de données à des fins statistiques sans possibilité de réidentifications sous contrainte de garanties de qualité statistique
-- Pouvoir évaluer un arbitrage entre qualité statistique et garantie du secret statistique
+- Pouvoir évaluer un arbitrage entre qualité statistique et garantie du secret, possiblement par base de données / projet
 
 ### Besoins par administration
 
@@ -49,3 +49,10 @@
 - Tenir compte des données tierces, qui peuvent faciliter la réidentification
 - Enjeu à garder en tête : si multiples anonymisation/synthèse des données sources, risques de réidentification par différenciation
 
+### Quels objectifs on se donne à fin novembre ?
+
+- Un outil, basé sur l'existant, qui évalue l'arbitrage quantité d'information / secret
+
+### Peut-on définir des indicateurs de succès ? Lesquels ?
+
+- Appliquer cet outil à des données, probablement open-data, possiblement fermées
