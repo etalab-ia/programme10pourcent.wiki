@@ -3,7 +3,10 @@
 *L'objectif de cet atelier est de cerner les objectifs du projet, l'impact visé et de de proposer un périmètre et des usages cibles.* 
 
 ### Présentation des participants de l'atelier
-- Pour chaque participant: Nom, Prénom, Métier, Service
+- Clément GUENAIS, Urbaniste des données, MIOM/DNUM/SDITN/Bureau Appui Transformation Numérique
+- Johnny PLATON, Data Scientist, Santé publique France
+- Emmanuelle MARTEL, Professeur d'éco-gestion, option SI, en BTS SIO, Lycée Parc de Vilgénis Massy
+- Quentin Leroy, Développeur DevOps, MIOM/DGPN/DRCPN/SAG/DNL/Division des Applications
 
 ### A quels besoins cherche-t-on à répondre / à quel problème cherche-t-on à apporter une solution ?
 - Est-ce un besoin de votre service ?
