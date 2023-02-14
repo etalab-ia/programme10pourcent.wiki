@@ -9,7 +9,8 @@
 - Quentin Leroy, Développeur DevOps, MIOM/DGPN/DRCPN/SAG/DNL/Division des Applications
 
 ### A quels besoins cherche-t-on à répondre / à quel problème cherche-t-on à apporter une solution ?
-- Comment trouver un expert ? Comment trouver un data scientist ? Existe-t-il une ou des communautés de data scientist ? d'ingénieur DevOps ? Je souhaiterais créer une communauté d'UX designers au sein du Ministère de l'Intérieur, comment constituer la communauté ? comment trouver ces profils/ces experts ?
+- Comment trouver un expert dans telle ou telle spécialité ? Comment trouver un data scientist ? Existe-t-il une ou des communautés de data scientist ? d'ingénieurs DevOps ? Je souhaiterais créer une communauté d'UX designers au sein du Ministère de l'Intérieur, comment constituer la communauté ? comment trouver ces profils/ces experts ?
+- Que fait le bureau d'à côté ? Quels sont les profils, profils de compétences qui constituent ce bureau ? Quelles sont les missions de ce bureau ?
 - C'est un besoin transverse, commun à toutes les administrations
 - Est-ce un besoin de votre service ?
 - Si pertinent, à quelles autres services pourrait-on également apporter cette solution ?
