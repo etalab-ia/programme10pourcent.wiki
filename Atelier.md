@@ -10,9 +10,13 @@
 
 ## A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 
+### Besoins généraux
+
 - Diffusion de données à un niveau fin en garantissant le secret statistique
 - Réutilisation de données à des fins statistiques sans possibilité de réidentifications sous contrainte de garanties de qualité statistique
 - Pouvoir évaluer un arbitrage entre qualité statistique et garantie du secret statistique
+
+### Besoins par administration
 
 - Assemblée Nationale : rendre accessible au public LexImpact, un modèle de micro-simulation basé sur OpenFisca, qui calcule les impôts et prestations sociales des ménages. Pour cela, il faut produire des données synthétiques et/ou anonymisées à partir des données ERFS, données source du modèle.
 - MTE : ouverture du modèle Prometheus et des données (ENL / ENP) en open-data => enjeu d'anonymisation.
@@ -20,3 +24,10 @@
     - enjeu de donner accès à toutes les bases sources aux utilisateurs privilégiés (chercheurs..)
     - enjeu de donner accès à INES au public => données synthétiques
     - Autre enjeu : dashboards d'aide à la décision sur données sensibles.
+- DGFIP : 
+    - ouverture de données en open-data => anonymisation
+    - projet d'extraction de données à partir de textes, envie de passer sur une infra cloud => données synthétiques
+- Insee : 
+    - diffusion open-data
+    - utiliser le SSP Cloud pour traiter des données partiellement sensibles
+    - enjeux de formation
