@@ -55,4 +55,4 @@
 
 ### Peut-on définir des indicateurs de succès ? Lesquels ?
 
-- Appliquer cet outil à des données, probablement open-data, possiblement fermées
+- Appliquer cet outil à des jeux de données, probablement open-data, possiblement fermées si possible, et pouvoir comparer notre métrique d'évaluation
