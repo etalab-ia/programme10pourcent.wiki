@@ -4,17 +4,52 @@
 
 ### Présentation des participants de l'atelier
 - Pour chaque participant: Nom, Prénom, Métier, Service
+- Alain Crawford, DS, DIE Direction Immobilier Etat
+- Mehdi
+- Benoit Courty
+
 
 ### A quels besoins cherche-t-on à répondre / à quel problème cherche-t-on à apporter une solution ?
+
+Mettre a disposition les nouveaux modeles de langage (LLM type ChatGPT) dans l'administration
+
 - Est-ce un besoin de votre service ?
+Oui
 - Si pertinent, à quelles autres services pourrait-on également apporter cette solution ?
+Beaucoup car les usages sont multiples :
+  - Extraction d'information
+  - Resume
+  - Classification
+  - Generation de texte (suggestion de reponse a une demande usager)
+  - Question Answering 
+  - Moderation de contenu / Anonymisation
+  - reformulation
+  - Suggestion d'amelioration d'aprres une liste d'avis usager
+  
 
 ### Idéalement, quel impact aura la solution que vous visez ? Quelles difficultés résorbera-t-elle, ou quelles nouvelles possibilités apportera-t-elle ?
+- Eviter les taches repetitive
+- Gain de qualite : respect d'une charte administrative
+- Gain de temps : delai de traitement raccourcis
+- Automatisation de taches nouvelle qui ne pouvait pas etre realisee manuellement
 
 ### Cadrage des objectifs finaux : 
 - Ce qui est dans le périmètre 
-- Ce qui est exclu du périmètre  
+  - Recherche des solutions
+  - Identifier les contraintes et possibilite
+  - Identifier les cas d'usages
+  - Hebergement du POC
+  - Besoin et Solution de deploiement : DiNUM
+  - Mettre a disposition une API
+  - Option : Perennisation de la solution
+
+- Ce qui est exclu du périmètre
+  - API publique : trop gourmand
+  - Uniquement du contenu texte
+
 - Quels objectifs d'ici l'été ? Quels objectifs d'ici la fin de la saison 2023 ?
+  - Ete:
+    - Déploiement chez Onyxia
 
 ### Peut-on définir des indicateurs de succès ? Lesquels ? 
 
@@ -62,13 +97,10 @@ La méthodologie qui sera déterminée pendant cet atelier pourra bien sûr êtr
 -
 
 ### Les technologies envisagées
-- python3 / R / etc.
-- bibliothèques ...
-- framework web ...
-- BDD ..., index ..., ETL ..., etc.
+- python3
 
 ### L'infrastructure requise
-- ...
+- Structure spécialisée en calcul : Plusieurs GPU et centaines de Go de RAM.
 
 ### Des remarques sur la maintenance à long terme de la solution envisagée ?
-- ...
+- Pereniser l'infrastructure et les competences
