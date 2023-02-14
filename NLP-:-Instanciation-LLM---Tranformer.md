@@ -5,8 +5,8 @@
 ### Présentation des participants de l'atelier
 - Pour chaque participant: Nom, Prénom, Métier, Service
 - Alain Crawford, DS, DIE Direction Immobilier Etat
-- Mehdi
-- Benoit Courty
+- Mehdi Boyer, DS, DiTP
+- Benoit Courty, DS, Assemblee nationale
 
 
 ### A quels besoins cherche-t-on à répondre / à quel problème cherche-t-on à apporter une solution ?
