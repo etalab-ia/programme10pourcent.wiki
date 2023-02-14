@@ -12,10 +12,9 @@
 - Comment trouver un expert dans telle ou telle spécialité ? Comment trouver un data scientist ? Existe-t-il une ou des communautés de data scientist ? d'ingénieurs DevOps ? Je souhaiterais créer une communauté d'UX designers au sein du Ministère de l'Intérieur, comment constituer la communauté ? comment trouver ces profils/ces experts ?
 - Que fait le bureau d'à côté ? Quels sont les profils, profils de compétences qui constituent ce bureau ? Quelles sont les missions de ce bureau ?
 - C'est un besoin transverse, commun à toutes les administrations
-- Est-ce un besoin de votre service ?
-- Si pertinent, à quelles autres services pourrait-on également apporter cette solution ?
 
 ### Idéalement, quel impact aura la solution que vous visez ? Quelles difficultés résorbera-t-elle, ou quelles nouvelles possibilités apportera-t-elle ?
+Onboarding pour un nouvel arrivant. Un nouvel arrivant pourra se repérer plus rapidement. Un nouvel arrivant aura connaissance plus facilement des missions des services/bureaux d'à côté. Exemple, on rentre le sigle d'un service/département dans le "moteur de recherche" et on a connaissance facilement de ses missions, des profils et compétences de l'effectif qui constitue le bureau.
 
 ### Cadrage des objectifs finaux : 
 - Ce qui est dans le périmètre 
