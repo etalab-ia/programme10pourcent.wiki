@@ -6,7 +6,8 @@
 - Clément GUENAIS, Urbaniste des données, MIOM/DNUM/SDITN/Bureau Appui Transformation Numérique
 - Johnny PLATON, Data Scientist, Santé publique France
 - Emmanuelle MARTEL, Professeur d'éco-gestion, option SI, en BTS SIO, Lycée Parc de Vilgénis Massy
-- Quentin Leroy, Développeur DevOps, MIOM/DGPN/DRCPN/SAG/DNL/Division des Applications
+- Quentin LEROY, Développeur DevOps, MIOM/DGPN/DRCPN/SAG/DNL/Division des Applications
+- Caroline PINTON, chargé d'études micro-simulation, MTE/CGDD/SEVS/SDEE
 
 ### A quels besoins cherche-t-on à répondre / à quel problème cherche-t-on à apporter une solution ?
 - Comment trouver un expert dans telle ou telle spécialité ? Comment trouver un data scientist ? Existe-t-il une ou des communautés de data scientist ? d'ingénieurs DevOps ? Je souhaiterais créer une communauté d'UX designers au sein du Ministère de l'Intérieur, comment constituer la communauté ? comment trouver ces profils/ces experts ?
