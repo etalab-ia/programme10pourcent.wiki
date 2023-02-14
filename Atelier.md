@@ -12,9 +12,10 @@
 
 ### Besoins généraux
 
-- Diffusion de données à un niveau fin en garantissant le secret statistique
+- Diffusion de données à un niveau fin en garantissant le secret statistique, que ce soit pour le public ou les réutilisateurs
 - Réutilisation de données à des fins statistiques sans possibilité de réidentifications sous contrainte de garanties de qualité statistique
 - Pouvoir évaluer un arbitrage entre qualité statistique et garantie du secret statistique
+- Enjeu à garder en tête : si multiples anonymisation/synthèse des données sources, risques de réidentification par différenciation
 
 ### Besoins par administration
 
@@ -31,3 +32,12 @@
     - diffusion open-data
     - utiliser le SSP Cloud pour traiter des données partiellement sensibles
     - enjeux de formation
+
+### Avez-vous connaissance d'autres administrations ayant ce type de besoin ?
+
+- CASD : 
+   - enjeu de reproductibilité des papiers scientifiques / open-science
+   - diffusion de données à un niveau plus fin
+- Santé Publique France : expérimentation sur le SSP CLoud mais données ultra sensibles
+- Archives publiques : coordonnées GPS
+
