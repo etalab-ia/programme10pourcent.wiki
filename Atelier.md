@@ -15,7 +15,6 @@
 - Diffusion de données à un niveau fin en garantissant le secret statistique, que ce soit pour le public ou les réutilisateurs
 - Réutilisation de données à des fins statistiques sans possibilité de réidentifications sous contrainte de garanties de qualité statistique
 - Pouvoir évaluer un arbitrage entre qualité statistique et garantie du secret statistique
-- Enjeu à garder en tête : si multiples anonymisation/synthèse des données sources, risques de réidentification par différenciation
 
 ### Besoins par administration
 
@@ -40,4 +39,13 @@
    - diffusion de données à un niveau plus fin
 - Santé Publique France : expérimentation sur le SSP CLoud mais données ultra sensibles
 - Archives publiques : coordonnées GPS
+
+## Cadrage des objectifs finaux
+
+### Périmètre
+
+- Données tabulaires : enquêtes et données administratives
+- On extrait du champ les tâches préalables (ex : identification de données sensibles avant anonymisation)
+- Tenir compte des données tierces, qui peuvent faciliter la réidentification
+- Enjeu à garder en tête : si multiples anonymisation/synthèse des données sources, risques de réidentification par différenciation
 
