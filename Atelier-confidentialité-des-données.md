@@ -1,6 +1,6 @@
 ## Présentation des membres de l'équipe
 
-- Chloé Lallemand - Assemblée Nationale
+- Chloé Lallemand, Emmanuel Raviart et Benoît Courty - Assemblée Nationale (LexImpact)
 - Kendrick Herzberg - Ministère de la Transition Ecologique
 - Benjamin Belrhomari - DREES
 - Mehdi El Yaakabi - DGFIP
