@@ -57,3 +57,9 @@
 ### Peut-on définir des indicateurs de succès ? Lesquels ?
 
 - Appliquer cet outil à des jeux de données, probablement open-data, possiblement fermées si possible, et pouvoir comparer notre métrique d'évaluation
+
+### TODO:
+
+- Entamer des démarches pour demander l'accès à l'enquête emploi
+- Créer un groupe sur Zotero pour construire une biblio
+- Ecrire un mail à des chercheurs (chercheuse à l'INSA notamment)
