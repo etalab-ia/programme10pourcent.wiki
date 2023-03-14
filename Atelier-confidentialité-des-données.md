@@ -7,6 +7,7 @@
 - Thomas Faria - Insee
 - Lucas Malherbe - Insee
 - Romain Avouac - Insee
+- Julien Jamme - Insee
 
 ## A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 
