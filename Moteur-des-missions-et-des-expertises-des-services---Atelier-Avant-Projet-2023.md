@@ -74,7 +74,7 @@ Embarquement des arrivants, compréhension de son administration.
 ## État des lieux de l'existant
 `Le but de cet atelier est de faire un état des lieux de l'existant, en partageant ce qui a déjà été fait par les membres de l'équipe et en recensant les ressources disponibles qui pourraient être utiles au projet.`
 ### Qu'est-ce qui a déjà été fait ?
-- [ ] Regarder ce qu'avait fait TK (? startup) sur le scraping de Place de l'emploi publique.
+- [ ] Regarder ce qu'avait fait TK (? startup) sur le scraping de Place de l'emploi publique. (💧 https://www.data.gouv.fr/fr/datasets/les-offres-diffusees-sur-la-place-de-lemploi-public/)
 💧 https://www.linkedin.com/
 💧 https://annuaire.ader.gouv.fr/search
 💧 https://lannuaire.service-public.fr/ (source : 💧 https://www.data.gouv.fr/fr/datasets/referentiel-de-lorganisation-administrative-de-letat/)
