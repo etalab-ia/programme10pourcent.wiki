@@ -58,7 +58,7 @@ Embarquement des arrivants, compréhension de son administration.
 ### Quelles sont les compétences clefs à réunir pour ce projet ?
 
 ## Les participants
-#### - 😃 Clément GUENAIS
+#### 😃 Clément GUENAIS
 `Urbaniste des données`
 `MIOM/DNUM/SDITN/Bureau Appui Transformation Numérique`
 #### 😃 Johnny PLATON
