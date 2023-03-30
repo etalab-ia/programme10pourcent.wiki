@@ -77,6 +77,7 @@ Embarquement des arrivants, compréhension de son administration.
 - [ ] Regarder ce qu'avait fait TK (? startup) sur le scraping de Place de l'emploi publique.
 💧 https://www.linkedin.com/
 💧 https://annuaire.ader.gouv.fr/search
+💧 https://lannuaire.service-public.fr/ (source : 💧 https://www.data.gouv.fr/fr/datasets/referentiel-de-lorganisation-administrative-de-letat/)
 
 * ScanR - Projet similaire pour les laboratoire de recherche
     * https://scanr.enseignementsup-recherche.gouv.fr/faq/
