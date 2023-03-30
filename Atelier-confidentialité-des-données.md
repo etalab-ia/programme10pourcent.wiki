@@ -3,11 +3,13 @@
 - Chloé Lallemand, Emmanuel Raviart et Benoît Courty - Assemblée Nationale (LexImpact)
 - Kendrick Herzberg - Ministère de la Transition Ecologique
 - Benjamin Belrhomari - DREES
-- Mehdi El Yaakabi - DGFIP
 - Thomas Faria - Insee
 - Lucas Malherbe - Insee
 - Romain Avouac - Insee
 - Julien Jamme - Insee
+- Raphael Ventura - Beta Gouv
+- Hugo Simon- DG Fip
+- Benjamin Taisne - Santé Publique France
 
 ## A quels besoins on cherche à répondre / à quel problème on cherche à apporter une solution ?
 
@@ -47,8 +49,8 @@
 
 - Données tabulaires : enquêtes et données administratives
 - On extrait du champ les tâches préalables (ex : identification de données sensibles avant anonymisation)
-- Tenir compte des données tierces, qui peuvent faciliter la réidentification
-- Enjeu à garder en tête : si multiples anonymisation/synthèse des données sources, risques de réidentification par différenciation
+- Tenir compte des données tierces, qui peuvent faciliter la ré-identification
+- Enjeu à garder en tête : si multiples anonymisation/synthèse des données sources, risques de ré-identification par différenciation
 
 ### Quels objectifs on se donne à fin novembre ?
 
