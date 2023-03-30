@@ -60,8 +60,12 @@
 
 - Appliquer cet outil à des jeux de données, probablement open-data, possiblement fermées si possible, et pouvoir comparer notre métrique d'évaluation
 
+### 
+
+- Julien a contacté Nancy Awad, proposition de présentation de leur outil et Chloé pourrait présenter la problématique de LexImpact.
+- 
+
 ### TODO:
 
 - Entamer des démarches pour demander l'accès à l'enquête emploi
-- Créer un groupe sur Zotero pour construire une biblio
 - Ecrire un mail à des chercheurs (chercheuse à l'INSA notamment)
