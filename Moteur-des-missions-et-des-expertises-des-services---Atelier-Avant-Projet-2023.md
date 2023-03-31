@@ -9,7 +9,7 @@ Copie du https://pad.numerique.gouv.fr/s/kN4co0YlI
 ### Users Stories
 - [ ] En tant que X je souhaite Y dans le but de Z 
 #### Pour qui ?
-Les resources humaines
+Les ressources humaines
 les animateur
 les spécialistes
 Nouveau arrivants
@@ -21,7 +21,7 @@ Mieux connaitre l'administration
 
 
 #### Les cas d'usages ? 
-Creation d'un réseaux : 
+Création d'un réseaux : 
 * Annimation d'un café UX :
 * > Qui sont les UX du ministère ?
 * Connaitre un perimètre : 
@@ -36,7 +36,7 @@ Besoin technique
 
 Pb : il faut que l'actualisation des compétences soit automatique. 
 
-Autre piste : moteur de recherche dans les organigrammes de l'Etat
+Autre piste : moteur de recherche dans les organigrammes de l’État
 
 ## Pour quel impact ?
 `Idéalement, quel impact aura la solution que vous visez ? Quelles difficultés résorbera-t-elle, ou quelles nouvelles possibilités apportera-t-elle ?
@@ -79,8 +79,11 @@ Embarquement des arrivants, compréhension de son administration.
 💧 https://annuaire.ader.gouv.fr/search
 💧 https://lannuaire.service-public.fr/ (source : 💧 https://www.data.gouv.fr/fr/datasets/referentiel-de-lorganisation-administrative-de-letat/)
 
+repo pour visuliser les offres data : 💧 https://github.com/taniki/data-jobs-publicservice
+Le code d'un ancien d'Etalab sur le scraping de place de l'emploi public : 💧 https://github.com/taniki/notebooks/tree/master/pep (il me dit qu'ils ont changé le design donc le code ne fonctionne plus)
+
 * ScanR - Projet similaire pour les laboratoire de recherche
-    * https://scanr.enseignementsup-recherche.gouv.fr/faq/
+    * https://scanr.enseignementsup-recherche.gouv.fr/faq/ 💧 https://github.com/dataesr/scanr
 Les questionnaires ne fonctionnent pas : Enquêtes partagé vos talents, 140 sur 25 000 
 ### Avez-vous connaissance de répertoires open source sur lesquels on pourrait s'appuyer (ou éventuellement de solutions propriétaires) ? 
 - `Quel est l'apport de cette ressource au projet ?`
@@ -189,15 +192,29 @@ CIGREF referentiel des emplois et compétences
 ### Des remarques sur la maintenance à long terme de la solution envisagée ?
 - `...`
 
+## Canaux de communication et liens
+~~Le pad en lecture https://pad.numerique.gouv.fr/s/kN4co0YlI~~
+Le Tchap https://tchap.gouv.fr/#/room/#CartographiedesmissionsetcomptencesLiP6WwhqOS:agent.interieur.tchap.gouv.fr
+Le wiki github du programme 10% https://github.com/etalab-ia/programme10pourcent/wiki/Cartographie-des-missions-comp%C3%A9tences-services--Atelier-Avant-Projet-2023
+
 ## Hitorique
-#### Hitorique des participants
+### Hitorique des participants
 😃 Emmanuelle MARTEL, Professeur d'éco-gestion, option SI, en BTS SIO, Lycée Parc de Vilgénis Massy
 😃 Quentin LEROY, Développeur DevOps, MIOM/DGPN/DRCPN/SAG/DNL/Division des Applications
 
-## Canaux de communication et liens
-Le pad en lecture https://pad.numerique.gouv.fr/s/kN4co0YlI
-Le Tchap https://tchap.gouv.fr/#/room/#CartographiedesmissionsetcomptencesLiP6WwhqOS:agent.interieur.tchap.gouv.fr
-Le wiki github du programme 10% https://github.com/etalab-ia/programme10pourcent/wiki/Cartographie-des-missions-comp%C3%A9tences-services--Atelier-Avant-Projet-2023
+### Ateliers
+#### 30/03/2023
+Pour le moment on se limite à trouver les services, nous n'avons pas de source avec des contacts et peut soulever un problème de droit 
+Identification de ressource pep sur data.gouv.fr plus ancien projet de scraping.
+Étude d'un cas d'offres sur place-emploi-public.gouv.fr (pep) puis recherche sur lannuaire.service-public.fr
+Exploration de ScanR (devons nous le réutiliser ou repartir de 0 ?)
+Schéma : ![image](https://user-images.githubusercontent.com/92976112/229059403-5363c79a-102c-4744-96c0-886c4bdd86a6.png)
+##### Prochainement
+Trouver un nom
+Aller plus loin avec ScanR
+Aide pour du front (Joseph gaRrone) ?
+
+ 
 
 ## Légende
 |😃 Membre actif|🤗 Coach actif|🙂 Contact|
