@@ -212,7 +212,7 @@ Schéma : ![image](https://user-images.githubusercontent.com/92976112/229059403-
 ##### Prochainement
 Trouver un nom
 Aller plus loin avec ScanR
-Aide pour du front (Joseph gaRrone) ?
+Aide pour du front (Joseph Garrone) ?
 
  
 
