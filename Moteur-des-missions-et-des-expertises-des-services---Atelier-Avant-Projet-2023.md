@@ -1,18 +1,16 @@
 Copie du https://pad.numerique.gouv.fr/s/kN4co0YlI
 # Moteur des missions et des expertises des services
-> Encore un reporting à faire, ça me prend plein de temps, c'est pas mon truc. Qui sais ? Mais ***où sont les experts data !*** ?
+> Encore un reporting à faire, ça me prend plein de temps, c'est pas mon truc. Qui sait ? Mais ***où sont les experts data !*** ?
 
-Cette rhétorique arrive dans nos activités du quotidien, souvent en annexe nos missions et pour plein d'expertises différentes. Parfois nous nous lançons dans une investigation mais celle-ci peut être longue et sans résultat. Et,  parfois, par lassitude dans cette démarche nous abandonnons ; bien-sûr jusqu'à la prochaine fois...
-
-Pour nous aider et pour commencer, je vous propose un moteur de croisement, un moteur de recherche. Un moteur qui va nous offrir une carte des missions, des services de l'état et de leurs membres : des agents, des experts. Il va reprendre ce qui existe déjà, l'[Annuaire | Service-public.fr](https://lannuaire.service-public.fr/) et la [Place de l'emploi public](https://place-emploi-public.gouv.fr/). Et tout cela va nous permettre plus facilement pour notre besoin d'aller vers les experts d'un domaine, d'abord vers un service (un bureau) puis vers un ou des individus.
-D’autres opportunités par la suite sont ouvertes à cet outil, ce moteur pivot, par exemple pour : 
+Besoin d'un spécialiste, d'identifier les missions d'un service ou de confronter son expertise avec des collègues alors pour commencer, je vous propose un pivot. Un moteur de recherche qui va nous offrir une carte des missions, des services de l'état et de leurs membres : les experts. Nous n'inventons rien, nous reprenons l'existant avec un peu d'intelligence artificiel. Les données sont là : l'[Annuaire | Service-public.fr](https://lannuaire.service-public.fr/) et la [Place de l'emploi public](https://place-emploi-public.gouv.fr/) et pourrons être completées par d'autre sources et d'autre référentiels.
+Par ailleurs ce moteur pivot nous ouvre les portes, par exemple pour : 
 * Mieux comprendre notre organisation et celle des autres.
-* Enrichir et faciliter l'actualisation [Référentiel de l'organisation administrative de l'Etat](https://www.data.gouv.fr/fr/datasets/referentiel-de-lorganisation-administrative-de-letat/).
+* Enrichir et faciliter l'actualisation du [Référentiel de l'organisation administrative de l'Etat](https://www.data.gouv.fr/fr/datasets/referentiel-de-lorganisation-administrative-de-letat/).
 * Augmenter nos annuaires.
 * Constituer des communautés.
 * Identifier un panel d'utilisateurs.
-* Trouver du code dans nos dépôts.
-* Pour aider à la rédaction et à la maintenance des fiches de poste.
+* Trouver du code dans nos dépôts et leurs auteurs.
+* Pour aider à la rédaction et à la maintenance des fiches de postes.
 
 ## C'est quoi le problème ?
 `A quels besoins cherche-t-on à répondre / à quel problème cherche-t-on à apporter une solution ?`
