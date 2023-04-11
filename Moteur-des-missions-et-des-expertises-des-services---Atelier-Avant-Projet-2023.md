@@ -1,6 +1,6 @@
 Copie du https://pad.numerique.gouv.fr/s/kN4co0YlI
 # Moteur des missions et des expertises des services
-> J'ai un problème ! Je tiens à jour mes dossiers mais je peine à fournir tous les reportings dessus, c'est pas vraiment mon métier et ça me prend plein de temps. Moi j'aimerai pouvoir contacter quelqu'un pour m'aider, c'est vraiment galère, je ne sais pas ou chercher ! Je pense qu'il existe, mais ***où est mon expert data !*** ?
+> Encore un reporting à faire, ça me prend plein de temps, c'est pas mon truc. Qui sais ? Mais ***où sont les experts data !*** ?
 
 Cette rhétorique arrive dans nos activités du quotidien, souvent en annexe nos missions et pour plein d'expertises différentes. Parfois nous nous lançons dans une investigation mais celle-ci peut être longue et sans résultat. Et,  parfois, par lassitude dans cette démarche nous abandonnons ; bien-sûr jusqu'à la prochaine fois...
 
