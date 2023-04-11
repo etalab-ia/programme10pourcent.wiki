@@ -1,5 +1,17 @@
 Copie du https://pad.numerique.gouv.fr/s/kN4co0YlI
 # Moteur des missions et des expertises des services
+J'ai un problème ! Je tiens à jour mes dossiers mais je peine à fournir tous les reportings dessus, c'est pas vraiment mon métier et ça me prend tout mon temps. Moi j'aimerai pouvoir contacter quelqu'un pour m'aider, c'est vraiment galère, je ne sais pas ou chercher ! Je pense qu'il existe, mais **où est mon expert data** ?
+
+Cette rhétorique arrive dans nos activités du quotidien pour toute les expertises. Nous lançons parfois une démarche d'investigation qui peut être longue et sans résultat. Par lassitude nous abandonnons jusqu'à une prochaine fois.
+
+Pour nous aider je vous propose pour commencer un moteur, un croisement de [Annuaire | Service-public.fr](https://lannuaire.service-public.fr/) et [Place de l'emploi public](https://place-emploi-public.gouv.fr/) qui nous offrirons une carte des missions, des services des l'état et et de leurs membres. Nous pourrons alors plus facilement contacter un expert dans un domaine pour notre besoin ou continuer une communauté pour mieux échanger dans notre demande.
+D’autres opportunités peuvent venir de cet outil par exemple pour : 
+* Enrichir et faciliter l'actualisation [Référentiel de l'organisation administrative de l'Etat](https://www.data.gouv.fr/fr/datasets/referentiel-de-lorganisation-administrative-de-letat/).
+* Mieux comprendre son organisation et les autres.
+* Constituer des communautés.
+* Identifier un panel d'utilisateurs.
+* Pour aider à la rédaction et à la maintenance des fiches de poste.
+
 ## C'est quoi le problème ?
 `A quels besoins cherche-t-on à répondre / à quel problème cherche-t-on à apporter une solution ?`
 - Comment trouver un expert dans telle ou telle spécialité ? Comment trouver un data scientist ? Existe-t-il une ou des communautés de data scientist ? d'ingénieurs DevOps ? Je souhaiterais créer une communauté d'UX designers au sein du Ministère de l'Intérieur, comment constituer la communauté ? comment trouver ces profils/ces experts ?
