@@ -1,15 +1,17 @@
 Copie du https://pad.numerique.gouv.fr/s/kN4co0YlI
 # Moteur des missions et des expertises des services
-J'ai un problème ! Je tiens à jour mes dossiers mais je peine à fournir tous les reportings dessus, c'est pas vraiment mon métier et ça me prend tout mon temps. Moi j'aimerai pouvoir contacter quelqu'un pour m'aider, c'est vraiment galère, je ne sais pas ou chercher ! Je pense qu'il existe, mais **où est mon expert data** ?
+> J'ai un problème ! Je tiens à jour mes dossiers mais je peine à fournir tous les reportings dessus, c'est pas vraiment mon métier et ça me prend plein de temps. Moi j'aimerai pouvoir contacter quelqu'un pour m'aider, c'est vraiment galère, je ne sais pas ou chercher ! Je pense qu'il existe, mais ***où est mon expert data !*** ?
 
-Cette rhétorique arrive dans nos activités du quotidien pour toute les expertises. Nous lançons parfois une démarche d'investigation qui peut être longue et sans résultat. Par lassitude nous abandonnons jusqu'à une prochaine fois.
+Cette rhétorique arrive dans nos activités du quotidien, souvent en annexe nos missions et pour plein d'expertises différentes. Parfois nous nous lançons dans une investigation mais celle-ci peut être longue et sans résultat. Et,  parfois, par lassitude dans cette démarche nous abandonnons ; bien-sûr jusqu'à la prochaine fois...
 
-Pour nous aider je vous propose pour commencer un moteur, un croisement de [Annuaire | Service-public.fr](https://lannuaire.service-public.fr/) et [Place de l'emploi public](https://place-emploi-public.gouv.fr/) qui nous offrirons une carte des missions, des services des l'état et et de leurs membres. Nous pourrons alors plus facilement contacter un expert dans un domaine pour notre besoin ou continuer une communauté pour mieux échanger dans notre demande.
-D’autres opportunités peuvent venir de cet outil par exemple pour : 
+Pour nous aider et pour commencer, je vous propose un moteur de croisement, un moteur de recherche. Un moteur qui va nous offrir une carte des missions, des services de l'état et de leurs membres : des agents, des experts. Il va reprendre ce qui existe déjà, l'[Annuaire | Service-public.fr](https://lannuaire.service-public.fr/) et la [Place de l'emploi public](https://place-emploi-public.gouv.fr/). Et tout cela va nous permettre plus facilement pour notre besoin d'aller vers les experts d'un domaine, d'abord vers un service (un bureau) puis vers un ou des individus.
+D’autres opportunités par la suite sont ouvertes à cet outil, ce moteur pivot, par exemple pour : 
+* Mieux comprendre notre organisation et celle des autres.
 * Enrichir et faciliter l'actualisation [Référentiel de l'organisation administrative de l'Etat](https://www.data.gouv.fr/fr/datasets/referentiel-de-lorganisation-administrative-de-letat/).
-* Mieux comprendre son organisation et les autres.
+* Augmenter nos annuaires.
 * Constituer des communautés.
 * Identifier un panel d'utilisateurs.
+* Trouver du code dans nos dépôts.
 * Pour aider à la rédaction et à la maintenance des fiches de poste.
 
 ## C'est quoi le problème ?
