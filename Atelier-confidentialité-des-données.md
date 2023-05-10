@@ -69,3 +69,24 @@
 
 - Entamer des démarches pour demander l'accès à l'enquête emploi
 - Ecrire un mail à des chercheurs (chercheuse à l'INSA notamment)
+
+## Etat de l'art - anonymisation en python
+
+### Modules d'anonymisation
+- Repo APHP : surtout de la pseudo et de la reconnaissance de NER
+- Module pynomizer : fichier stratégie d'anonymisation, puis run en boite noire. Surtout de la suppression, remplacement par valeurs externes
+> https://github.com/rwnx/pynonymizer/tree/master
+- Module anonympy : pas hyper poussé mais il y a des options (bruit, PCA...)
+> https://www.codeproject.com/Articles/5324569/anonympy-Data-Anonymization-with-Python
+- Module sur Postgre : PostSQL. Boite noire pareil
+> https://postgresql-anonymizer.readthedocs.io/en/stable/
+- Ancien projet Etalab : que k-anonymat, peut être une base intéressante car même jeux de données
+> https://github.com/SGMAP-AGD/anonymisation/tree/master
+
+### Modules de contrôle d'anonymat
+- Module pycanon : beaucoup de tests de k-anonymité, de l-diversité... Bon outil de contrôle
+> https://pypi.org/project/pycanon/
+
+### Autres langages
+https://sdcpractice.readthedocs.io/en/latest/
+https://sdctheory.readthedocs.io/en/latest/anon_methods.html#classification-of-sdc-methods
