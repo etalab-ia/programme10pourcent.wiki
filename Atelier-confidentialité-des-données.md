@@ -70,7 +70,7 @@
 - Entamer des démarches pour demander l'accès à l'enquête emploi
 - Ecrire un mail à des chercheurs (chercheuse à l'INSA notamment)
 
-## Etat de l'art - anonymisation en python
+## Etat de l'art - modules d'anonymisation (python principalement)
 
 ### Modules d'anonymisation
 - Repo APHP : surtout de la pseudo et de la reconnaissance de NER
@@ -87,6 +87,6 @@
 - Module pycanon : beaucoup de tests de k-anonymité, de l-diversité... Bon outil de contrôle
 > https://pypi.org/project/pycanon/
 
-### Autres langages
+### Autres langages (R++)
 https://sdcpractice.readthedocs.io/en/latest/
 https://sdctheory.readthedocs.io/en/latest/anon_methods.html#classification-of-sdc-methods
