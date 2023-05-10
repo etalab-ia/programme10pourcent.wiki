@@ -90,3 +90,32 @@
 ### Autres langages (R++)
 https://sdcpractice.readthedocs.io/en/latest/
 https://sdctheory.readthedocs.io/en/latest/anon_methods.html#classification-of-sdc-methods
+
+## Méthodologie proposée
+
+### Ligne directrice
+Dans un premier temps, il s'agira de rédiger un récapitulatif de ce que dit le droit en terme d'anonymisation et de secret statistique, afin de faire un état de l'art de ce qui a été fait dans la litérature en terme d'anonymisation, et de recenser les différentes méthodologies mathématiques possibles.
+
+Dans un second temps, faire les étapes citées ci-dessous et déterminer comment automatiser la méthode d'anonymisation avec n'importe quelle donnée tabulaire en entrée.
+
+Dans un temps simultané, réfléchir et développer un module adverse afin de tester les différentes méthodes d'anonymisation et leur pertinence. Ceci viendra de paire avec la qualité et disponibilité de jeux de données connexe, en particulier pour le critère de corrélation.
+
+Dans un autre temps, développer la capacité de combiner NER et anonymisation. A partir de données textuelles, convertir en tabulaire et anonymiser. Il y aurait cependant une fuite d'information non contrôllée. non controlée d'une qq sorte. 
+
+
+### Réflexion sur la méthodologie généralisée et généralisable
+
+- Méthodologie possible : déterminer les variables sensibles propres au jeu de données, et les variables utiles propres à l'étude. Autrement dit, les variables target (à inclure dans le fichier final), et les variables témoins (identifiantes et quasi-identifiantes, qui seront utiles lors d'une re-nonymisiation).
+- Classifier les types de variables sensibles, afin de pouvoir : 
+    - Disposer de deux scénarios : celui où la variable sensible est utile à l'étude, et celui où elle ne l'est pas
+    - Déterminer une technique d'anonymisation adaptée dans ces deux scénarios
+    - Déterminer une certaine distance pour chacune de ces catégories de variable sensible, afin de créer une fonction générale qui évalue une lecture du compromis entre information utile et information anonyme.
+- Préprocessing possible : regarder la corrélation entre les différentes variables pour en retirer les redondantes
+- Réflexion sur la fonction générale d'évaluation de la lecture du compromis entre information utile et anonyme
+
+
+*Exemple : répartition géographique de telle ou telle profession médicale.*
+* Information utile : Localisation géographique, nature de la profession
+* Information sensible : localisation géographiques, infos personnelles sur le practicien et potentiellement profession (dépend de la répartition).
+* Mesure de compromis entre utile et anonyme : distribution des coordonnées gps est proche ou lointaine de la ditribution initiale? Distance géographique?
+
